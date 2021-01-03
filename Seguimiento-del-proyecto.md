@@ -3,6 +3,7 @@
 ## Resumen ejecutivo (800 palabras aproximadamente)
 ### Indicadores del proyecto
 ### Integración con otros equipos
+Se trata de un proyecto de un solo equipo, no hay integración con otros grupos.
 
 ## Descripción del sistema
 
