@@ -1,8 +1,8 @@
-### Documento equipo Guadalhorce
+# Documento equipo Guadalhorce
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
-# Indicadores del proyecto
-# Integración con otros equipos
+### Indicadores del proyecto
+### Integración con otros equipos
 
 ## Descripción del sistema
 
