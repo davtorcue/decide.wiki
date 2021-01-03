@@ -1,6 +1,6 @@
 # Decide-Guadalhorce-Cabina
 
-* grupo 2
+* Grupo 2
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3/M4
