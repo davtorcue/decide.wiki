@@ -10,7 +10,7 @@
 | Recio Real, Manuel| x  | x  | x  | x  | x  | x  |
 | Rodríguez Llamas, Alonso  | x  | x  | x  | x  | x  | x  |
 | Toro Cuevas, David | x  | x  | x  | x  | x  | x  |
-| *TOTAL* | x  | x  | x  | x  | x  | x  |
+| **TOTAL** | x  | x  | x  | x  | x  | x  |
 
 ### Integración con otros equipos
 Se trata de un proyecto de un solo equipo, no hay integración con otros grupos.
