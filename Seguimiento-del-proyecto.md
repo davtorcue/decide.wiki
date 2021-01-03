@@ -6,12 +6,14 @@
 * Milestone en el que se entrega la documentación: M3/M4
 
 ## Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto
-* Martínez Cabo, Antonio - x
-* Peñuela Ruíz, Jose - x
-* Perea Olías, Marta - x
-* Recio Real, Manuel - x
-* Rodríguez Llamas, Alonso - x
-* Toro Cuevas, David - x
+| Miembro del equipo |Esfuerzo |
+| ------------- | :-------------: |
+| Martínez Cabo, Antonio  | x  | x  | 
+| Peñuela Ruíz, Jose  | x  | x  | 
+| Perea Olías, Marta  | x  | x  |
+| Recio Real, Manuel | x  | x  | 
+| Rodríguez Llamas, Alonso  | x  | x  | 
+| Toro Cuevas, David | x  | x  |
 
 ## Enlaces de interés:
 
@@ -23,7 +25,7 @@
 | Martínez Cabo, Antonio  | x  | x  | x  | x  | x  | x  |
 | Peñuela Ruíz, Jose  | x  | x  | x  | x  | x  | x  |
 | Perea Olías, Marta  | x  | x  | x  | x  | x  | x  |
-| Recio Real, Manuel| x  | x  | x  | x  | x  | x  |
+| Recio Real, Manuel | x  | x  | x  | x  | x  | x  |
 | Rodríguez Llamas, Alonso  | x  | x  | x  | x  | x  | x  |
 | Toro Cuevas, David | x  | x  | x  | x  | x  | x  |
 | **TOTAL** | x  | x  | x  | x  | x  | x  |
