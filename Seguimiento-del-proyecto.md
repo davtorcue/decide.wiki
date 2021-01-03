@@ -1,6 +1,6 @@
 # Documento equipo Guadalhorce
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo
 ### Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC| Test | Issues | Incremento
 | ------------- | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
