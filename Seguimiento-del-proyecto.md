@@ -1,8 +1,24 @@
-# Documento equipo Guadalhorce
+# Decide-Guadalhorce-Cabina
 
+* grupo 2
+* Curso escolar: 2020/2021
+* Asignatura: Evolución y gestión de la configuración
+* Milestone en el que se entrega la documentación: M3/M4
+
+## Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto
+* Martínez Cabo, Antonio - x
+* Peñuela Ruíz, Jose - x
+* Perea Olías, Marta - x
+* Recio Real, Manuel - x
+* Rodríguez Llamas, Alonso - x
+* Toro Cuevas, David - x
+
+## Enlaces de interés:
+
+# Documento del desarrollo
 ## Resumen ejecutivo
 ### Indicadores del proyecto
-| Miembro del equipo | Horas | Commits | LoC| Test | Issues | Incremento
+| Miembro del equipo | Horas | Commits | LoC| Test | Issues | Incremento |
 | ------------- | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | Martínez Cabo, Antonio  | x  | x  | x  | x  | x  | x  |
 | Peñuela Ruíz, Jose  | x  | x  | x  | x  | x  | x  |
