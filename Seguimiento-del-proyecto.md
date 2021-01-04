@@ -99,7 +99,7 @@ Se nos pedirán una serie de datos, que se completarán con los siguiente campos
 
 Username: guadalhorce.
 
-Email address: guadaldecide@gmail.com.
+Email address: guadaldecide@gmail<i></i>.com.
 
 Password: guadalhorce.
 
