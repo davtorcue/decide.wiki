@@ -39,6 +39,78 @@ Se trata de un proyecto de un solo equipo, no hay integración con otros grupos.
 
 ## Entorno de desarrollo
 
+En esta sección, se realizará una descripción del entorno de desarrollo que los diferentes miembros del equipo hemos escogido con el fin de facilitar el desempeño y la comunicación entre nosotros. Este entorno no dependerá del uso de una máquina virtual desde Windows o del propio sistema operativo de Ubuntu. Una vez aclarado este aspecto, se explicará en que se basa nuestro entorno, y en cuales son los pasos necesarios a realizar para que cualquiera persona que lo necesite pueda preparar su equipo para empezar a desarrollar en este proyecto.
+
+El entorno de desarrollo elegido se centrará en Django y cada miembro desarrollará las diferentes funcionalidades de forma local, actualizando con sus implementaciones el repositorio alojado en la herramienta de gestión de código fuente GitHub.
+
+Ahora sí podemos comenzar con la preparación del entorno de desarrollo. Para ello, el primer paso será clonar el repositorio de trabajo desde un terminal, en nuestro caso:
+
+    git clone https://github.com/davtorcue/decide.git
+
+(Cabe mencionar que antes de comenzar a trabajar, el usuario deberá navegar entre las diferentes ramas según su desempeño, pero esto se tratará en otro apartado)
+
+A continuación, dentro de la carpeta clonada decide, crearemos un entorno virtual de python, a través del comando: 
+
+    python3 -m venv guadalhorce 
+
+Destacar que guadalhorce el nombre elegido para nuestro entorno virtual. El siguiente paso es indicar a python que se usará ese entorno para instalar todas las dependencias, esto se encuentra en un script situado dentro de guadalhorce, y se indicará a través de la siguiente línea de comando:
+
+    source guadalhorce/bin/activate
+
+Instalaremos los requisitos a través del archivo requirements.txt (el equipo ha preparado este documento con la versión adecuada de python para evitar errores en la instalación). La instalación se realizará ejecutando:
+
+    pip install -r requirements.txt
+
+Ya podemos configurar la base de datos, en este caso estamos empleando postgres (en el caso de no tener instalado postgres, se deberá ejecutar el comando "sudo apt install postgres”). En el caso de utilizar el subsistema de Ubuntu para Windows, debemos ejecutar un comando adicional que arranque el servicio, este es     sudo service postgresql start. Para crear la base de datos, entramos como usuario postgres en la terminal: 
+
+    sudo su - postgres
+
+Ya tenemos permisos para crear usuarios.
+
+Siendo usuario de postgres, lanzaremos dos sentencias sql, que nos permitan crear primero un usuario, a través de la sentencia:
+ 
+    psql -c “create user guadalhorce with password ‘guadalhorce’”
+ 
+El usuario y la contraseña será el mismo para todos los miembros del equipo, para evitar así posibles olvidos para los diferentes usuarios.
+
+La creación de la base de datos en sí es muy parecida al paso anterior, cambiando la sentencia sql por:
+ 
+    psql -c “create database guadalhorcedb with owner guadalhorce”
+ 
+De nuevo, el valor del nombre de la base de datos es común para todos. Ya podemos salir del usuario postgres “exit”.
+
+Navegamos a la carpeta decide (decide/decide) y copiamos el archivo local_settings.example.py a otro archivo llamado local_settings.py (el archivo viene preparado para poder y desplegar la aplicación de forma local), si algún usuario quisiera lanzar la aplicación desde una dirección diferente, únicamente tendría que modificar el archivo local_settings.py (destacar que este archivo nunca subirá a ninguna de las ramas de GitHub, pues se tratan de configuraciones individuales que dependen de las preferencias de los miembros del equipo). Para copiar el archivo, ejecutamos:
+
+    cp local_settings.example.py local_settings.py 
+
+La edición del archivo, en caso de necesitarse, puede hacerse con cualquier de las herramientas de edición de texto de las que disponga. Se modificarán las URLs en la sección de APIS y la URL de la sección BASEURL.
+
+Continuaremos con la migración, que creará las tablas de la base de datos para almacenar los datos de la aplicación de decide. Para ello, ejecutaremos:
+ 
+    ./manage.py migrate 
+
+Esto crea una serie de tablas para cada una de las secciones de decide.
+
+Por último, debemos tener un usuario que nos permita acceder a la interfaz de administración que nos proporciona Django. Esto se realizará a través de la línea de código:
+ 
+    ./manage.py createsuperuser
+ 
+Se nos pedirán una serie de datos, que se completarán con los siguiente campos:
+
+Username: guadalhorce.
+
+Email address: guadaldecide@gmail.com.
+
+Password: guadalhorce.
+
+Una vez creado el super usuario correctamente, únicamente tenemos que ejecutar:
+
+     ./mange.py runserver
+ 
+Así la aplicación de decide se estará ejecutando en la dirección local señalada para ello en local_settings.py. Se accederá con el usuario previamente creado y ya podrán realizarse las pruebas y modificaciones que sean necesarias.
+
+Únicamente señalar que para un mejor desempeño de las tareas, todos los miembros del equipo hemos acordado utilizar Visual Studio Code, que facilita una interfaz de trabajo más cómoda e intuitiva que la terminal convencional, haciendo más eficiente el desempeño del trabajo.
+
 ## Gestión de incidencias
 
 ## Gestión del código fuente
