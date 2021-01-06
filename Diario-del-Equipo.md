@@ -88,7 +88,7 @@ Reunión preparatoria para el desarrollo de la tarea conjunta asignada a los dos
  ### ACTA 2020/21-04
 * **Asistentes**: 
 
-ALonso Rodríguez Llamas, David Toro Cuevas
+Alonso Rodríguez Llamas, David Toro Cuevas
 * **Descripción de la reunión**:
 
 Reunidos en Sevilla, el día 7 de diciembre de 2020, a las 18:45 horas: 
