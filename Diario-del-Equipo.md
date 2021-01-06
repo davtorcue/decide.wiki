@@ -22,8 +22,88 @@
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-### ACTA 2019-01
-* Asistentes: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
-* Acuerdos tomados:
-   * Acuerdo 2019-01-01: redacción del acuerdo
-   * Acuerdo 2019-01-NN: redacción del acuerdp
+### ACTA 2020/21-01
+* **Asistentes**: 
+
+Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 5 de noviembre de 2020, a las 18:00 horas: 
+En esta primera reunión tendrá lugar el acta de constitución del proyecto. Se definirá el alcance del proyecto, la gestión y los criterios de aceptación en los que se basará el trabajo del equipo, así como información básica del proyecto, justificación del desarrollo del mismo y se empleará como guía que marcará el camino que seguirá el equipo de desarrollo.
+* **Acuerdos tomados**:
+    * Conflicto: Un miembro del equipo no muestra interés por el proyecto ni participa en las tareas que se le asignan. 
+         * Acuerdo 2020/21-01-01: Dar parte a el tutor de nuestro proyecto y al coordinador de la asignatura para dar de baja al alumno en nuestro proyecto. 
+
+    * Conflicto: Dos miembros del equipo entran en conflicto a la hora de plantear la solución a un problema, y no son capaces de llegar a un acuerdo.
+         * Acuerdo 2020/21-01-02: Se le planteará el problema al resto del equipo, y será la opción que decida el conjunto, mediante una votación, la que se implemente. 
+
+    * Conflicto: Un miembro del grupo no está de acuerdo con alguna o algunas de las tareas que se le han asignado.
+         * Acuerdo 2020/21-01-03: Se realizará una reunión formal del grupo, en las que se expondrán las razones por las cuáles el miembro del grupo está en desacuerdo, se contemplará la dificultad de la/s misma/s y, si procede, todo el equipo ayudará con la realización de esta/s tarea/s. 
+
+    * Conflicto: La calidad del trabajo realizado por alguno de los miembros no responde a los estándares establecidos por el equipo.
+         * Acuerdo 2020/21-01-04: El integrante del grupo deberá rehacer esta sección del proyecto, solicitando ayuda del resto del equipo en caso de no conseguir llegar al nivel de calidad solicitado. 
+ 
+    * Conflicto: Un integrante no atiende a las demandas del grupo y no tiene buena actitud frente al proyecto.
+         * Acuerdo 2020/21-01-05: Su actitud quedará recogida en el diario de grupo y se podrá incluso demandar la ayuda de un coordinador de la asignatura. 
+
+    * Conflicto: Un miembro del equipo comunica al grupo que no podrá ajustarse a las fechas establecidas para la entrega de su tarea.
+         * Acuerdo 2020/21-01-06: Se realizará una revisión del trabajo realizado por el integrante, llegando a subdividirse la tarea en caso de una carga excesiva de trabajo. 
+
+### ACTA 2020/21-02
+* **Asistentes**: 
+
+Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 16 de noviembre de 2020, a las 11:00 horas: 
+Reunión de preparación del entorno de trabajo para los miembros del equipo. Se marcaron las herramientas a utilizar, destacando Trello para la creación de tableros de trabajo, donde se asignarían las tareas y se podría observar el desarrollo del proyecto, y el uso de GitHub como repositorio para el equipo, tanto para el código como para la documentación asociada al desarrollo del proyecto.
+También se acordó preparar el entorno de desarrollo para que todos los miembros puedan comenzar a trabajar de manera local en sus dispositivos.
+* **Acuerdos tomados**:
+    * Conflicto: Llevar un seguimiento del trabajo de los miembros de equipo. 
+         * Acuerdo 2020/21-02-01: Emplear la herramienta Trello para controlar las tareas asignadas, así como su desarrollo en el tiempo. 
+
+    * Conflicto: Repositorio compartido donde almacenar los datos asociados al proyecto.
+         * Acuerdo 2020/21-02-02: Uso de la herramienta GitHub por parte de todos los miembros del equipo. 
+
+ ### ACTA 2020/21-03
+* **Asistentes**: 
+
+Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 23 de noviembre de 2020, a las 10:30 horas: 
+Reunión de evaluación y reparto de tareas. Se presentaron un total de cuatro tareas asociadas a la aplicación Decide, y otras dos asociadas al desarrollo de la documentación de seguimiento del proyecto. Se estipuló un reparto por parejas para tres de las cuatros tareas de Decide, quedando la cuarta dependiente de la evolución del proyecto. Las tareas asociadas a la documentación se desarrollarán por todos los miembros del equipo.
+* **Acuerdos tomados**:
+    * Conflicto: Reparto de las tareas de forma justa y equitativa. 
+         * Acuerdo 2020/21-03-01: Emplear técnicas de azar para el reparto de tareas. Justificada por la experiencia equitativa de los miembros. 
+
+* **Asistentes**: 
+
+Antonio Martínez Cabo, Jose Peñuela Ruíz
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 5 de diciembre de 2020, a las 17:30 horas: 
+Reunión preparatoria para el desarrollo de la tarea conjunta asignada a los dos miembros del equipo. Se trató de manera general la definición de la funcionalidad a realizar, quedando como tarea para la próxima reunión elaborar un planteamiento de resolución del problema.
+
+ ### ACTA 2020/21-04
+* **Asistentes**: 
+
+ALonso Rodríguez Llamas, David Toro Cuevas
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 7 de diciembre de 2020, a las 18:45 horas: 
+Reunión preparatoria para el desarrollo de la tarea conjunta asignada a los dos miembros del equipo. Problema con el despliegue de uno de los miembros del equipo. La reunión se centró en la preparación del entorno de trabajo del alumno, posible soluciones y alternativas en el caso de no poder solucionarse de forma adecuada.
+
+   * Conflicto: Problemas con el entorno de trabajo.
+        * Acuerdo 2020/21-04-01: Uso de una maquina virtual limpia, con un espacio de memoria mayor que la anterior. 
+
+ ### ACTA 2020/21-05
+* **Asistentes**: 
+
+Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 8 de diciembre de 2020, a las 18:45 horas: 
+Reunión de seguimiento del proyecto, todos los grupos avanzan con las diferentes tareas o desarrollan los documentos de seguimiento. La reunión se desarrolla sin incidentes. Avances en la tarea de la multipregunta y pregunta del tipo si/no. Desarrollo de las actas de reuniones pertinentes y avances en la sección de entorno de desarrollo.
+
+La reunión transcurre de forma correcta.
