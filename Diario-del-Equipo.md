@@ -117,5 +117,5 @@ Marta Perea Olías, Manuel Recio Real
 Reunidos en Sevilla, el día 12 de diciembre de 2020, a las 12:00 horas: 
 Reunión de la pareja para seguimiento de las tareas y coordinación entre miembros. Se plantean algunos problemas con la creación de varios votos en una misma pregunta, y se acuerda centrarse en este aspecto durante la próxima semana.
 
-    * Conflicto: No encontrar una solución al problema planteado. 
-         * Acuerdo 2020/21-07-01: Acordar una reunión con el resto de miembros para encontrar una solución al problema planteado.
+   * Conflicto: No encontrar una solución al problema planteado. 
+        * Acuerdo 2020/21-07-01: Acordar una reunión con el resto de miembros para encontrar una solución al problema planteado.
