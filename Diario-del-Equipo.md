@@ -16,9 +16,9 @@
 ## Resumen de total de reuniones empleadas en el equipo
 
 * Total de reuniones: TR
-* Total de reuniones presenciales: TRP
+* Total de reuniones presenciales: No han sido posibles debido a la actual situación.
 * Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
+* Total de tiempo empleado en reuniones presenciales: No procede.
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
@@ -107,3 +107,15 @@ Reunidos en Sevilla, el día 8 de diciembre de 2020, a las 18:45 horas:
 Reunión de seguimiento del proyecto, todos los grupos avanzan con las diferentes tareas o desarrollan los documentos de seguimiento. La reunión se desarrolla sin incidentes. Avances en la tarea de la multipregunta y pregunta del tipo si/no. Desarrollo de las actas de reuniones pertinentes y avances en la sección de entorno de desarrollo.
 
 La reunión transcurre de forma correcta.
+
+ ### ACTA 2020/21-06
+* **Asistentes**: 
+
+Marta Perea Olías, Manuel Recio Real
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 12 de diciembre de 2020, a las 12:00 horas: 
+Reunión de la pareja para seguimiento de las tareas y coordinación entre miembros. Se plantean algunos problemas con la creación de varios votos en una misma pregunta, y se acuerda centrarse en este aspecto durante la próxima semana.
+
+    * Conflicto: No encontrar una solución al problema planteado. 
+         * Acuerdo 2020/21-07-01: Acordar una reunión con el resto de miembros para encontrar una solución al problema planteado.
