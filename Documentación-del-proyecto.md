@@ -184,7 +184,7 @@ Para explicar el proceso que seguiremos para garantizar la integración continua
 El proceso de integración continua que se usará será el siguiente:
 1. Una de las ramas se mergeará con la rama _develop-guadalhorce_ mediante un pull-request.
 2. Un día después, se mergeará otra de las ramas con _develop-guadalhorce_, y se solucionarán los errores que puedan surgir.
-3. Un día después se mergeará otra de las ramas y se solucionarán los errores que surgen.
+3. Se repite el paso dos, hasta que todas las funcionalidades estén integradas en la rama _develop-guadalhorce_ y todos lo fallos estén corregidos.
 
 De esta forma, se estará integrando el código continuamente. Además se estarán solucionando los problemas o incongruencias que puedan surgir, de forma que evitamos combinar distintos subsistemas de golpe y encontrarnos todos los problemas de integrarlos así. 
 
