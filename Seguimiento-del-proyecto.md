@@ -168,12 +168,12 @@ Así la aplicación de decide se estará ejecutando en la dirección local seña
 
 ## Gestión de la construcción e integración continua
 
-_Para la gestión de la construcción e integración continua se usarán las siguientes herramientas:
-* Trello
-* Codacy
-* Travis
-* Github
-* Heroku_
+_Herramientas:_
+* _Trello_
+* _Codacy_
+* _Travis_
+* _Github_
+* _Heroku_
 
 Estas herramientas serán usadas de la siguiente forma:
 
@@ -182,8 +182,11 @@ Estas herramientas serán usadas de la siguiente forma:
 **GitHub** será usado como repositorio, de forma que, como se ha mencionado anteriormente, mediante ramas, el equipo pueda tener todo el código en un mismo sitio y también pueda ir controlando los cambios que se han ido produciendo. Además, gracias a el uso de GitHub vamos a poder usar otras herramientas de gran ayuda, como son Travis o Codacy.
 
 **Travis** controlará los builds, y que el código de las ramas pase todas las pruebas, de forma que no se creen dependencias, incongruencias, o haya segmentos de código repetido entre la rama específica y la rama principal (master). Cada vez que se haga un push de cualquiera de las ramas al repositorio, travis lanzará un build. Además, una vez hechos los cambios pertinentes a la rama y que se quieran mergear con el código, se dispondrá a solicitar la pull request a la rama con la que se quiera mergear, lo que también disparará un build en travis, el cuál estará disponible para que el jefe de proyecto lo vea y decida si aceptar o no la pull request.
+
 Para la integración de Travis con GitHub, necesitamos que nuestro proyecto contenga un archivo .yaml. En este archivo, se deben especificar las fases para el build. Estas fases son las que se muestran a continuación: 
+
 /***TODO: incorporar archivo .yaml ***/
+
 Entre las fases, destacamos la fase del lenguaje, en la que debemos especificar a travis el lenguaje en el que está desarrollado nuestra aplicación y la versión, en nuestro caso Python 3.6. Además, también se especifican los servicios de los que se va a hacer uso, como el servicio postgres en el cuál tenemos alojada nuestra base de datos.
 Este archivo .yaml se tendrá que ir modificando a medida que se vayan implementando más herramientas como por ejemplo, para el despliegue de la aplicación.
 
