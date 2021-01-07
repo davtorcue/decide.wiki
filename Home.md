@@ -4,4 +4,4 @@ Somos un equipo de trabajo de seis alumnos de la Universidad de Sevilla de cuart
 
 En los siguientes links puedes encontrar:
 * [El diario de equipo](https://github.com/davtorcue/decide/wiki/Diario-del-Equipo)
-* [Documentación del proyecto](https://github.com/davtorcue/decide/wiki/Seguimiento-del-proyecto)
+* [Documentación del proyecto](https://github.com/davtorcue/decide/wiki/Documentaci%C3%B3n-del-proyecto)
