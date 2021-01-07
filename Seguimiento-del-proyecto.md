@@ -185,7 +185,27 @@ Estas herramientas serán usadas de la siguiente forma:
 
 Para la integración de Travis con GitHub, necesitamos que nuestro proyecto contenga un archivo .yaml. En este archivo, se deben especificar las fases para el build. Estas fases son las que se muestran a continuación: 
 
-/***TODO: incorporar archivo .yaml ***/
+    dist: xenial
+    
+    services:
+      - postgresql
+    addons:
+      postgresql: "9.4"
+    before_script:
+      - psql -U postgres -c "create user decide password 'decide'"
+      - psql -U postgres -c "create database test_decide owner decide"
+      - psql -U postgres -c "ALTER USER decide CREATEDB"
+    language: python
+    python:
+      - "3.6"
+    install:
+      - pip install -r requirements.txt
+      - pip install codacy-coverage
+    script:
+      - cd decide
+      - coverage run --branch --source=. ./manage.py test --keepdb --with-xunit
+      - coverage xml
+      - python-codacy-coverage -r coverage.xml
 
 Entre las fases, destacamos la fase del lenguaje, en la que debemos especificar a travis el lenguaje en el que está desarrollado nuestra aplicación y la versión, en nuestro caso Python 3.6. Además, también se especifican los servicios de los que se va a hacer uso, como el servicio postgres en el cuál tenemos alojada nuestra base de datos.
 Este archivo .yaml se tendrá que ir modificando a medida que se vayan implementando más herramientas como por ejemplo, para el despliegue de la aplicación.
