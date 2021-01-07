@@ -35,6 +35,24 @@ Se trata de un proyecto de un solo equipo, no hay integración con otros grupos.
 
 ## Descripción del sistema
 
+Los principales cambios que se plantean para el proyecto son:
+- Añadir una interfaz de Sí/No
+- Añadir una interfaz de varias preguntas en una misma votación
+- Añadir una interfaz de votación por preferencia
+- Implementar un cliente para móvil
+
+#Añadir una interfaz de Sí/No.
+Para llevar a cabo esta funcionalidad planteamos añadir una opción en las preguntas para hacerlas de este tipo. Lo que implicaría hacer una pregunta de este tipo sería la imposibilidad de añadir ninguna opción a la pregunta (puesto que consideramos que añadir más opciones a una pregunta de sí o no es algo con poco sentido), y que al guardar la pregunta se añadirán automáticamente dos opciones, una de sí y una de no.
+
+#Añadir una interfaz de varias preguntas en una misma votación
+Para llevar a cabo esta funcionalidad, se plantea
+
+#Añadir una interfaz de votación por preferencia
+Para realizar esta funcionalidad hemos planteado que en las votaciones se cojan las respuestas de todas las opciones puesto que éstas tendrán una numeración no menor de 1 y no mayor del número de opciones para representar la preferencia. Se planifican cambios en la manera de encriptar los datos de este tipo de votación para obtener el voto y en la manera de contar los votos puesto que no se contarán votos como tal si no los números de cada una de las opciones.
+
+#Implementar un cliente para móvil
+Esta es la funcionalidad que se plantea más complicada, sin embargo es aquella en la que el equipo trabajará al completo en ella.
+
 ## Visión global del proceso de desarrollo
 
 ## Entorno de desarrollo
