@@ -77,6 +77,7 @@ Reunión de evaluación y reparto de tareas. Se presentaron un total de cuatro t
     * Conflicto: Reparto de las tareas de forma justa y equitativa. 
          * Acuerdo 2020/21-03-01: Emplear técnicas de azar para el reparto de tareas. Justificada por la experiencia equitativa de los miembros. 
 
+ ### ACTA 2020/21-04
 * **Asistentes**: 
 
 Antonio Martínez Cabo, Jose Peñuela Ruíz
@@ -85,7 +86,7 @@ Antonio Martínez Cabo, Jose Peñuela Ruíz
 Reunidos en Sevilla, el día 5 de diciembre de 2020, a las 17:30 horas: 
 Reunión preparatoria para el desarrollo de la tarea conjunta asignada a los dos miembros del equipo. Se trató de manera general la definición de la funcionalidad a realizar, quedando como tarea para la próxima reunión elaborar un planteamiento de resolución del problema.
 
- ### ACTA 2020/21-04
+ ### ACTA 2020/21-05
 * **Asistentes**: 
 
 Alonso Rodríguez Llamas, David Toro Cuevas
@@ -97,7 +98,7 @@ Reunión preparatoria para el desarrollo de la tarea conjunta asignada a los dos
    * Conflicto: Problemas con el entorno de trabajo.
         * Acuerdo 2020/21-04-01: Uso de una maquina virtual limpia, con un espacio de memoria mayor que la anterior. 
 
- ### ACTA 2020/21-05
+ ### ACTA 2020/21-06
 * **Asistentes**: 
 
 Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
@@ -108,7 +109,7 @@ Reunión de seguimiento del proyecto, todos los grupos avanzan con las diferente
 
 La reunión transcurre de forma correcta.
 
- ### ACTA 2020/21-06
+ ### ACTA 2020/21-07
 * **Asistentes**: 
 
 Marta Perea Olías, Manuel Recio Real
