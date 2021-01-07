@@ -37,11 +37,11 @@ En esta primera reunión tendrá lugar el acta de constitución del proyecto. Se
     * Conflicto: Dos miembros del equipo entran en conflicto a la hora de plantear la solución a un problema, y no son capaces de llegar a un acuerdo.
          * Acuerdo 2020/21-01-02: Se le planteará el problema al resto del equipo, y será la opción que decida el conjunto, mediante una votación, la que se implemente. 
 
-    * Conflicto: Un miembro del grupo no está de acuerdo con alguna o algunas de las tareas que se le han asignado.
-         * Acuerdo 2020/21-01-03: Se realizará una reunión formal del grupo, en las que se expondrán las razones por las cuáles el miembro del grupo está en desacuerdo, se contemplará la dificultad de la/s misma/s y, si procede, todo el equipo ayudará con la realización de esta/s tarea/s. 
+    * Conflicto: Un miembro del equipo no está de acuerdo con alguna o algunas de las tareas que se le han asignado.
+         * Acuerdo 2020/21-01-03: Se realizará una reunión formal del equipo, en las que se expondrán las razones por las cuáles el miembro del equipo está en desacuerdo, se contemplará la dificultad de la/s misma/s y, si procede, todo el equipo ayudará con la realización de esta/s tarea/s. 
 
     * Conflicto: La calidad del trabajo realizado por alguno de los miembros no responde a los estándares establecidos por el equipo.
-         * Acuerdo 2020/21-01-04: El integrante del grupo deberá rehacer esta sección del proyecto, solicitando ayuda del resto del equipo en caso de no conseguir llegar al nivel de calidad solicitado. 
+         * Acuerdo 2020/21-01-04: El integrante del equipo deberá rehacer esta sección del proyecto, solicitando ayuda del resto del equipo en caso de no conseguir llegar al nivel de calidad solicitado. 
  
     * Conflicto: Un integrante no atiende a las demandas del grupo y no tiene buena actitud frente al proyecto.
          * Acuerdo 2020/21-01-05: Su actitud quedará recogida en el diario de grupo y se podrá incluso demandar la ayuda de un coordinador de la asignatura. 
