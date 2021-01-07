@@ -197,7 +197,7 @@ Para integrar esta herramienta con travis, es necesario obtener en Codacy una Pr
 
 /***TODO: incorporar archivo .yaml ***/
 
-/***TODO: 5 indicadores de calidad de los builds***/
+/***TODO: 5 indicadores de calidad de los builds ***/
 
 
 ## Gestión de liberaciones, despliegue y entregas
