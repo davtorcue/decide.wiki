@@ -105,7 +105,7 @@ Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Re
 * **Descripción de la reunión**:
 
 Reunidos en Sevilla, el día 8 de diciembre de 2020, a las 18:45 horas: 
-Reunión de seguimiento del proyecto, todos los grupos avanzan con las diferentes tareas o desarrollan los documentos de seguimiento. La reunión se desarrolla sin incidentes. Avances en la tarea de la multipregunta y pregunta del tipo si/no. Desarrollo de las actas de reuniones pertinentes y avances en la sección de entorno de desarrollo.
+Reunión de seguimiento del proyecto, todos los grupos avanzan con las diferentes tareas o desarrollan los documentos de seguimiento. La reunión se desarrolla sin incidentes. Avances en la tarea de pregunta del tipo si/no. Desarrollo de las actas de reuniones pertinentes y avances en la sección de entorno de desarrollo.
 
 La reunión transcurre de forma correcta.
 
