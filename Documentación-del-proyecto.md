@@ -34,6 +34,8 @@
 Se trata de un proyecto de un solo equipo, no hay integración con otros grupos.
 
 ## Descripción del sistema
+Decide es una aplicación de votación desarrollada por wadobo y adaptada por los profesores de la ETSII. Esta aplicación funciona de la siguiente manera
+
 
 Los principales cambios que se plantean para el proyecto son:
 - Añadir una interfaz de Sí/No
@@ -43,15 +45,18 @@ Los principales cambios que se plantean para el proyecto son:
 
 ### Añadir una interfaz de Sí/No.
 Para llevar a cabo esta funcionalidad planteamos añadir una opción en las preguntas para hacerlas de este tipo. Lo que implicaría hacer una pregunta de este tipo sería la imposibilidad de añadir ninguna opción a la pregunta (puesto que consideramos que añadir más opciones a una pregunta de sí o no es algo con poco sentido), y que al guardar la pregunta se añadirán automáticamente dos opciones, una de sí y una de no.
+Subsistemas afectados: Votaciones.
 
 ### Añadir una interfaz de varias preguntas en una misma votación
-Para llevar a cabo esta funcionalidad, se plantea
+Para llevar a cabo esta funcionalidad, se plantea cambiar el modelo de votación, de tal manera que ahora estas puedan albergar más de una pregunta por cada votación. Esto supondrá realizar también cambios en el voting serializer para que admita un conjunto de preguntas en vez de sol una, y también en el booth puesto que este cambio no se puede tratar con la infraestructura que tenemos de base en decide.
+Subsistemas afectados: Votaciones, cabina de votaciones, visualización de resultados.
 
 ### Añadir una interfaz de votación por preferencia
 Para realizar esta funcionalidad hemos planteado que en las votaciones se cojan las respuestas de todas las opciones puesto que éstas tendrán una numeración no menor de 1 y no mayor del número de opciones para representar la preferencia. Se planifican cambios en la manera de encriptar los datos de este tipo de votación para obtener el voto y en la manera de contar los votos puesto que no se contarán votos como tal si no los números de cada una de las opciones.
+Subsistemas afectados: Votaciones, cabina de votaciones, visualización de resultados.
 
 ### Implementar un cliente para móvil
-Esta es la funcionalidad que se plantea más complicada, sin embargo es aquella en la que el equipo trabajará al completo en ella.
+Esta es la funcionalidad que se plantea más complicada, sin embargo es aquella en la que el equipo trabajará al completo en ella. Este punto es el de mayor incertidumbre
 
 ## Visión global del proceso de desarrollo
 En esta sección vamos a explicar cómo se ejecutaría un proceso de desarrollo en nuestro equipo, para ello hablaremos de dos partes, una sobre la organización del equipo y otra sobre la propia implementación del código. En nuestro caso no vamos a colaborar con otros grupos para nuestro subsistema y, por tanto, solo vamos a desarrollar la parte de decide-cabina. 
