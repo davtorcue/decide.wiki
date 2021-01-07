@@ -54,6 +54,39 @@ Para realizar esta funcionalidad hemos planteado que en las votaciones se cojan 
 Esta es la funcionalidad que se plantea más complicada, sin embargo es aquella en la que el equipo trabajará al completo en ella.
 
 ## Visión global del proceso de desarrollo
+En esta sección vamos a explicar cómo se ejecutaría un proceso de desarrollo en nuestro equipo, para ello hablaremos de dos partes, una sobre la organización del equipo y otra sobre la propia implementación del código. En nuestro caso no vamos a colaborar con otros grupos para nuestro subsistema y, por tanto, solo vamos a desarrollar la parte de decide-cabina. 
+
+Empezaremos primero con la parte sobre la organización, hemos designado un jefe de proyecto que será quien va a revisar las pull request de las distintas ramas y aparte hará de mediador en el caso de que exista algún conflicto entre los distintos integrantes del equipo. Respecto al reparto de tarea, se ha repartido las seis personas que conforman el equipo en grupos de 2, los grupos designados fueron: Manuel-Marta, Antonio-Jose y Alonso-David. Nos hemos repartido las tareas poniéndonos de acuerdo entre los distintos integrantes del equipo para hacerlo de la manera más equitativa posible, de tal forma de que hemos repartido un cambio del sistema para cada grupo y ha quedado libre un último cambio, estimado mayor respecto el resto que se hará en coordinación entre los tres grupos. Además, hemos creado un tablero kanban usando Trello donde hemos puesto las tareas del proyecto con sus asignaciones. 
+
+Vamos a definir también los métodos de comunicación entre el equipo de desarrollo. El primero es Whatsapp que usamos para comunicarnos de forma más informal, de tal forma que su uso es para aclaraciones o dudas rápidas o para organizar una reunión. Después usamos un servidor en Discord, donde realizamos las reuniones que hemos organizado a través de Whatsapp y, donde también aprovechamos para subir cualquier clase de documentos, tutoriales o apuntes (tanto nuestros como de los profesores). Por último, también usamos correo electrónico, pero normalmente para contactar con nuestro tutor.
+
+Como equipo hemos decidido que usaremos un repositorio de github para la implementación del código de los cambios, donde hemos hecho un fork del repositorio de decide que se nos ha otorgado por parte de la asignatura y hemos creado una rama llamada “develop” de donde han surgido otra rama por cada cambio que queremos desarrollar, de tal forma que cuando se termine un cambio se haga un merge con el código de esa rama y la rama develop y una vez que todos los cambios estén en la rama develop se probará que estos funcionen correctamente, en caso de encontrar bugs estos se arreglarán en una rama específica para arreglarlos y en caso de no encontrarlos se hará un merge con el master de nuestro repositorio de esa forma conseguiremos la nueva versión de nuestro decide. Como se ha dicho anteriormente será el jefe de proyecto, en nuestro caso, David Toro Cuevas el encargado de aceptar las distintas pull request que se hagan y de hablar con el equipo en el caso de que hubiese algún problema. 
+
+También hemos usado otras herramientas durante el desarrollo de estos cambios, estas son: 
+- Travis para realizar los tests definidos sobre la aplicación de forma automática, en nuestro caso, se probarán los test cada vez que se haga un merge de una rama con otra, Travis estará conectado a nuestro repositorio de github descrito anteriormente. 
+
+- Codacy también está conectado a nuestro repositorio y nos servirá como herramienta de análisis de código, de control de calidad y de supervisor de la deuda tecnológica de nuestro proyecto. La idea de usar Codacy es saber dónde están la mayoría malas prácticas y/o errores en nuestro código que causan un mayor impacto en nuestra aplicación, de esta forma podremos arreglarlas para tener un código lo más depurado posible. 
+
+- Heroku donde desplegaremos nuestra aplicación, solo se desplegará la rama master donde estará todo el desarrollo de los cambios hechos hasta esa versión (dependiendo del milestone en el que nos encontremos), de esta forma tendremos algunos de los 4 cambios para el M2 y el resto de los cambios para el M3. 
+
+Por último, vamos a poner un ejemplo de un cambio propuesto al sistema y vamos a definir el conjunto de tareas o acciones que deben ser realizadas para dar por terminado el cambio en concreto, en nuestro caso hablaremos de “Realización de una votación por preferencia” que tendría los siguientes pasos: 
+1. Este paso no será el primero realmente, lo voy a usar para aclarar que entre los pasos que voy a definir siempre va a existir un paso intermedio que se podrá realizar en medio de cada paso, este paso en concreto se trata de la búsqueda de información, tanto de python como de django y de lo que se considere necesario. Hemos considerado vital definir este paso porque nuestro grupo no tiene experiencia o desconoce muchas de las cosas necesarias para este trabajo y ha sido un problema que ha sido recurrente durante el desarrollo. Mencionar que prácticamente no sabemos nada de python ya que no es algo que se nos haya enseñado durante la carrera y tampoco de django ya que nuestro único conocimiento son las pocas cosas que hemos visto en la asignatura de egc. 
+
+2. En nuestro caso lo primero que hicimos fue crear la tarea en Trello donde tenemos nuestro tablero kanban, asignándole la etiqueta “Desarrollo” y asignando las dos personas encargadas de esta tarea. 
+
+3. Creamos una rama en nuestro repositorio de GitHub a partir de la rama develop que creamos al principio en el repositorio y a la que llamaremos guadalhorce-preferences. 
+
+4. Clonamos el repositorio en nuestra máquina o sistema ubuntu y accedemos a la rama que habíamos creado. 
+
+5. Una vez hecho eso, empezaremos a trabajar con el código y haremos los cambios y/o añadidos necesarios para completar el cambio que estamos desarrollando. Una vez que lo hayamos terminado (o mientras desarrollamos código para ir probándolo) desplegaremos nuestra aplicación en local y veremos si funciona lo que hemos hecho o no. En caso negativo, habrá que arreglarlo. Se realizará un commit en el caso de que se deje el trabajo a medias para tener el progreso en el repositorio. 
+
+6. Una vez comprobado que funciona se hará un commit para guardar el cambio en la rama y se procederá a hacer un push a la rama develop donde estarán todos los cambios realizados por los grupos. En este push es cuando se usará Travis para correr las pruebas hechas por el equipo automáticamente. 
+
+7. Una vez que se han implementado los cambios y, por tanto, todos están en develop se probará la aplicación para encontrar bugs o errores y en caso de encontrarlos se creará otra rama para solucionarlos. Una vez arreglados se hará un push de la rama de corrección a develop.
+
+8. Una vez estén todos los errores (al menos los encontrados) arreglados se hará un push a la rama master desde develop, pasaremos las tareas en el tablero kanban a “Hecho” y se creará una nueva versión del proyecto. 
+
+9. Por último, se desplegará la aplicación usando Heroku. 
 
 ## Entorno de desarrollo
 
