@@ -194,7 +194,10 @@ Por otro lado, mientras que Travis corre las pruebas, **Codacy** controlará que
 Para integrar esta herramienta con travis, es necesario obtener en Codacy una Project API del repositorio, y en travis, editar las propiedades del build y añadir la variable de entorno como “CODACY_PROJECT_TOKEN”
 
 **Heroku** es el entorno de despliegue que vamos a usar para nuestra aplicación. Para integrarlo con travis, en necesarios realizar algunos cambios en el .yaml. Es necesario incluir otra fase, que será la fase de deploy, en la que hay que especificar el proveedor, la app a desplegar, la estrategia y por último una api key, como se muestra a continuación:
+
 /***TODO: incorporar archivo .yaml ***/
+
+/***TODO: 5 indicadores de calidad de los builds***/
 
 
 ## Gestión de liberaciones, despliegue y entregas
