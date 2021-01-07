@@ -176,10 +176,10 @@ Así la aplicación de decide se estará ejecutando en la dirección local seña
 En esta sección vamos a explicar los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Para ellos hablaremos de tres partes, una sobre el proceso de integración continua que se usará, otra sobre las herramientas que se está usando para dar soporte al proceso, y por último se comentarán cuáles son los indicadores de calidad de los builds que se utilizarán para guiar el proceso.
 
 Para explicar el proceso que seguiremos para garantizar la integración continua, es necesario describir primero la forma en la que el equipo se ha dividido el trabajo. El grupo, de seis integrantes, se ha dividido por parejas, las cuáles trabajarán cada una en una funcionalidad. Para poder trabajar paralelamente, se ha creado una rama _develop-guadalhorce_ a partir de la cuál se creará otra para cada funcionalidad: 
-*_guadalhorce-multiquestion_
-*_guadalhorce-yesno_
-*_guadalhorce-preferences_
-*_ULTIMA RAMA_
+* _guadalhorce-multiquestion_
+* _guadalhorce-yesno_
+* _guadalhorce-preferences_
+* _ULTIMA RAMA_
 
 El proceso de integración continua que se usará será el siguiente:
 1. Una de las ramas se mergeará con la rama _develop-guadalhorce_ mediante un pull-request.
@@ -187,6 +187,7 @@ El proceso de integración continua que se usará será el siguiente:
 3. Un día después se mergeará otra de las ramas y se solucionarán los errores que surgen.
 
 De esta forma, se estará integrando el código continuamente. Además se estarán solucionando los problemas o incongruencias que puedan surgir, de forma que evitamos combinar distintos subsistemas de golpe y encontrarnos todos los problemas de integrarlos así. 
+
 Cabe destacar que en este proceso también cabe la posibilidad de que en un mismo día se realicen más de un merge, según el equipo considere conveniente. Además será necesario que, aunque el código a mergear no pase las pruebas, y por lo tanto no se recomiende aceptar la pull-request, ésta se acepte, ya que de otra forma, sería imposible ir realizando esta integración continua.
 
 _Herramientas:_
