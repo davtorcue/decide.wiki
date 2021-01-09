@@ -169,6 +169,90 @@ Así la aplicación de decide se estará ejecutando en la dirección local seña
 
 ## Gestión de incidencias
 
+En esta sección describiremos en detalle el proceso de gestión de incidencias que se ha seguido en el proyecto conforme este se iba desarrollando. Este proceso ha ido evolucionando a lo largo del tiempo ya que se empezó usando Trello para nuestras incidencias y estas no estaban muy detalladas ni se seguía un proceso definido, por lo que tomamos la decisión de empezar a usar GitHub para la gestión de incidencias usando un tablero de proyecto e “issues”, todo proporcionado por GitHub. Desde aquí establecemos un método más definido para reportar y tratar incidencias en el que, con las nuevas herramientas, podemos dar todos los detalles necesarios para nuestras incidencias y además incluimos el uso de una plantilla común para reportarlas para llevar una mejor organización.
+
+Es importante destacar que nuestro proyecto, al tratarse de un trabajo que se ha realizado en solitario, sin integración con otros equipos, no recibiremos ni emitiremos incidencias a otros grupos y las incidencias que tendremos serán únicamente internas, es decir, provenientes de nosotros mismos, para nosotros mismos.
+
+
+Un resumen de cómo funcionaría el proceso comenzaría con la detección de un fallo, bug o algún funcionamiento anómalo , incluso de un comportamiento de nuestro sistema que alguno de los miembros del grupo de trabajo no considere correcto o prefiere que sea tratado de otra manera. Esta detección daría lugar a una ‘CR’ (change request) o petición de cambio que llegará a los desarrolladores. Tras revisar y estudiar dicha petición tendremos tres maneras distintas de tratarla. La primera de las opciones sería rechazarla, en cuyo caso se notificará este rechazo al emisor de la petición de cambio.
+La segunda opción sería aplazarla y se requerirá al propietario de la petición que nos proporcione información extra para poder tratar mejor su propuesta de cambio.
+La tercera, por último, sería aceptarla, que daría paso a la preparación de la incidencia y su paquete de trabajo, así como su planificación y asignación a uno o más miembros del grupo. Una vez hecho esto habrá que priorizar este cambio y podremos entonces finalmente pasar a implementar el cambio. Conforme se trabaja en este cambio y una vez se haya finalizado es importante ir actualizando la información relacionada con la incidencia (como el estado de la misma). También, si procede, se deberá vincular dicha incidencia a un commit.
+Por último, una vez la incidencia haya sido completada, se añadirá un comentario que resuma cómo se ha resuelto la incidencia de forma breve y esta quedará verificada y se podrá cerrar.
+Si al trabajar en el cambio o al estudiarlo con el equipo se decide que no se implementará dicho cambio se justificará dicha decisión con un comentario en la incidencia.
+
+## Creación de incidencias
+***
+El equipo de trabajo tendrá a su disposición una plantilla que se usará para la creación de nuevas incidencias. El proceso a seguir para crear incidencias en nuestro grupo será ir a nuestro tablero del proyecto en GitHub [https://github.com/davtorcue/decide/projects/1](https://github.com/davtorcue/decide/projects/1) y crear una nueva nota en la columna “To Do”, hecho esto la convertiremos en “Issue” y desde ahí le proporcionaremos la información descrita en la plantilla, en caso de ser un fallo del sistema, y las etiquetas correspondientes. Una nueva incidencia es importante que, además de un título y una descripción que reflejen de manera precisa y concreta el problema, dispongan de más información que nos ayude a llevar un mejor control. Para ello utilizaremos una serie de etiquetas que darán información adicional de la incidencia en cuestión y que son muy simples de usar e identificar en nuestro tablero de incidencias.
+
+Tendremos una gran cantidad de etiquetas de las cuales algunas vienen ya predefinidas en Github, que separaremos en distintos tipos:
+
+1. Etiqueta según tipo de cambio:
+
+***Bug**: Define a la incidencia como un error en el código que hay que arreglar para que la aplicación funcione correctamente.
+
+*Enhancement: Define el cambio especificado en la incidencia como un cambio de código funcional que mejorará o modificará el funcionamiento de una parte de la aplicación o una funcionalidad completa.
+
+*Documentation: Define que hay información que es necesario mejorar o aportar en la documentación del proyecto.
+
+*Help Wanted: Especifica que para el cambio solicitado en esta incidencia el encargado o encargados de la misma necesitan ayuda para sacarla adelante.
+
+*Question: Proporciona una pregunta al equipo de desarrollo los cuales recibirán y contestarán con la mayor brevedad posible.
+
+2. Etiqueta según la incidencia:
+
+*Invalid: Define el cambio que se solicita en la incidencia como innecesario o que es incorrecto lo que se pide.
+
+*Duplicated: Define que una incidencia igual a esta ya existe y por lo tanto está duplicada y no se consideraría válida.
+
+*WontFix: Definirá una incidencia la cual, a pesar de poder representar un posible fallo o riesgo en el sistema, el equipo, por los motivos que tengan consideren que no se llevará a cabo este cambio.
+
+3. Etiqueta del estado de la incidencia:
+
+*New: Indica que la incidencia se acaba de crear y todavía no se ha estudiado.
+	
+*Accepted: Indica que la incidencia, tras estudiarse, ha sido aceptada.
+	
+*Deferred: Indica que la incidencia, tras estudiarse, ha sido aplazada.
+
+*Rejected: Indica que la incidencia, tras estudiarse, ha sido rechazada.
+
+*Started: Indica que se ha empezado a trabajar en dicha incidencia.
+
+*Fixed: Indica que se han implementado los cambios necesarios para arreglar lo que se nos propone en la incidencia.
+
+*Verified: Indica que se ha verificado que la resolución de lo que especifica en la incidencia se ha llevado a cabo correctamente.
+
+4. Etiqueta de la prioridad de la incidencia:
+
+*Definen la prioridad de cada incidencia y son de menor a mayor prioridad **LOW, MEDIUM, HIGH** y **CRITICAL**.
+
+5. Etiqueta de rol:
+
+*Definen el rol encargado de tratar dicha incidencia y es importante hacerlo, para tener claro quién es el responsable. En nuestro caso, todos los integrantes del proyecto somos desarrolladores y un jefe de proyecto, por lo que las etiquetas de este tipo que tendremos disponibles son **PM** (Project Manager) y **ALL**, haciendo referencia a que todos los miembros, como desarrolladores, somos responsables de dicha incidencia.
+
+## Proceso de depuración
+
+Lo primero que habría que hacer sería informar de la incidencia, y dar toda la información posible y tratar que esta sea lo más breve y precisa posible, aunque si es una incidencia ya existente lo que tendríamos que hacer es fusionar ambas, por lo que añadiremos la información de la nueva en la existente.
+Para llevar un mejor control de los fallos encontrados utilizaremos una plantilla para reportarlos de forma más sistemática
+
+> PLANTILLA PARA INFORMAR DE UNA INCIDENCIA:
+
+
+Título: *Incidencia con xxxx - Funcionalidad: xxxx*
+
+Descripción:
+-Pasos a seguir para reproducir el bug (puede añadir más pasos):
+1.-
+2.-
+3.-
+
+-Salida esperada y qué salida ha obtenido.
+
+-Información adicional.
+> 
+
+
+
 ## Gestión del código fuente
 
 ## Gestión de la construcción e integración continua
