@@ -180,23 +180,23 @@ La tercera, por último, sería aceptarla, que daría paso a la preparación de 
 Por último, una vez la incidencia haya sido completada, se añadirá un comentario que resuma cómo se ha resuelto la incidencia de forma breve y esta quedará verificada y se podrá cerrar.
 Si al trabajar en el cambio o al estudiarlo con el equipo se decide que no se implementará dicho cambio se justificará dicha decisión con un comentario en la incidencia.
 
-## Creación de incidencias
-***
+### Creación de incidencias
+
 El equipo de trabajo tendrá a su disposición una plantilla que se usará para la creación de nuevas incidencias. El proceso a seguir para crear incidencias en nuestro grupo será ir a nuestro tablero del proyecto en GitHub [https://github.com/davtorcue/decide/projects/1](https://github.com/davtorcue/decide/projects/1) y crear una nueva nota en la columna “To Do”, hecho esto la convertiremos en “Issue” y desde ahí le proporcionaremos la información descrita en la plantilla, en caso de ser un fallo del sistema, y las etiquetas correspondientes. Una nueva incidencia es importante que, además de un título y una descripción que reflejen de manera precisa y concreta el problema, dispongan de más información que nos ayude a llevar un mejor control. Para ello utilizaremos una serie de etiquetas que darán información adicional de la incidencia en cuestión y que son muy simples de usar e identificar en nuestro tablero de incidencias.
 
 Tendremos una gran cantidad de etiquetas de las cuales algunas vienen ya predefinidas en Github, que separaremos en distintos tipos:
 
 1. Etiqueta según tipo de cambio:
 
-***Bug**: Define a la incidencia como un error en el código que hay que arreglar para que la aplicación funcione correctamente.
+* **Bug**: Define a la incidencia como un error en el código que hay que arreglar para que la aplicación funcione correctamente.
 
-*Enhancement: Define el cambio especificado en la incidencia como un cambio de código funcional que mejorará o modificará el funcionamiento de una parte de la aplicación o una funcionalidad completa.
+* Enhancement: Define el cambio especificado en la incidencia como un cambio de código funcional que mejorará o modificará el funcionamiento de una parte de la aplicación o una funcionalidad completa.
 
-*Documentation: Define que hay información que es necesario mejorar o aportar en la documentación del proyecto.
+* Documentation: Define que hay información que es necesario mejorar o aportar en la documentación del proyecto.
 
-*Help Wanted: Especifica que para el cambio solicitado en esta incidencia el encargado o encargados de la misma necesitan ayuda para sacarla adelante.
+* Help Wanted: Especifica que para el cambio solicitado en esta incidencia el encargado o encargados de la misma necesitan ayuda para sacarla adelante.
 
-*Question: Proporciona una pregunta al equipo de desarrollo los cuales recibirán y contestarán con la mayor brevedad posible.
+* Question: Proporciona una pregunta al equipo de desarrollo los cuales recibirán y contestarán con la mayor brevedad posible.
 
 2. Etiqueta según la incidencia:
 
@@ -230,27 +230,53 @@ Tendremos una gran cantidad de etiquetas de las cuales algunas vienen ya predefi
 
 *Definen el rol encargado de tratar dicha incidencia y es importante hacerlo, para tener claro quién es el responsable. En nuestro caso, todos los integrantes del proyecto somos desarrolladores y un jefe de proyecto, por lo que las etiquetas de este tipo que tendremos disponibles son **PM** (Project Manager) y **ALL**, haciendo referencia a que todos los miembros, como desarrolladores, somos responsables de dicha incidencia.
 
-## Proceso de depuración
+### Proceso de depuración
 
 Lo primero que habría que hacer sería informar de la incidencia, y dar toda la información posible y tratar que esta sea lo más breve y precisa posible, aunque si es una incidencia ya existente lo que tendríamos que hacer es fusionar ambas, por lo que añadiremos la información de la nueva en la existente.
-Para llevar un mejor control de los fallos encontrados utilizaremos una plantilla para reportarlos de forma más sistemática
+Para llevar un mejor control de los fallos encontrados utilizaremos una plantilla para reportarlos de forma más sistemática. Las plantillas estarán disponibles al final de la sección.
+
+
+Reportada la incidencia, seguiremos una serie de pasos:
+
+1. Reproducción:
+
+Las técnicas a usar para la reproducción del fallo dependerán de la persona que se encargue de ello y de la información disponible. En cualquier caso, el objetivo de este paso es entender la naturaleza del fallo y prepararnos para el siguiente paso.
+
+2. Diagnosticar
+
+Tras reproducir y estudiar el fallo procederemos a realizar hipótesis y experimentos que nos ayuden a saber dónde, cómo y por qué se está produciendo el error.
+En este paso utilizaremos mucho la prueba y el error para intentar localizar el fallo.
+Si tras hacer varias hipótesis y experimentos no damos con la tecla podremos solicitar ayuda a otro compañero.
+
+3. Arreglar
+
+Partiendo de un estado inicial en que nuestras pruebas pasan correctamente podremos crear una nueva pequeña prueba que testee la parte del código diagnosticada y con esto podremos confirmar que hay un problema en esa parte y podremos empezar a arreglar dicho código.
+Después de esto comprobaremos que el error se ha subsanado bien pasando las pruebas y entonces subiremos nuestro progreso.
+
+4. Analizar
+
+
+Finalmente, después de haber arreglado los errores trataremos de aprender de los mismos, para ello es importante que mientras arreglamos el código defectuoso pensemos bien qué está pasando y por qué está pasando para entender mejor el funcionamiento del sistema y de nuestro código, de esta forma seguramente podamos evitar futuros fallos o si estos suceden minimizamos su impacto en el proyecto, pues tendremos más conocimiento para tratarlos.
+
+
 
 > PLANTILLA PARA INFORMAR DE UNA INCIDENCIA:
-
 
 Título: *Incidencia con xxxx - Funcionalidad: xxxx*
 
 Descripción:
 -Pasos a seguir para reproducir el bug (puede añadir más pasos):
-1.-
-2.-
-3.-
+1.
+2.
+3.
 
 -Salida esperada y qué salida ha obtenido.
 
 -Información adicional.
-> 
 
+> PLANTILLA PARA INFORMAR DE UNA INCIDENCIA DE DOCUMENTACIÓN:
+
+Título: *Incidencia con xxxx - Funcionalidad: xxxx*
 
 
 ## Gestión del código fuente
