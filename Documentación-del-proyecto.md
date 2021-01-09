@@ -262,9 +262,9 @@ Finalmente, después de haber arreglado los errores trataremos de aprender de lo
 
 * PLANTILLA PARA INFORMAR DE UNA INCIDENCIA:
 
-    Título: *Incidencia con xxxx - Funcionalidad: xxxx*
+    **Título:** *Incidencia con xxxx - Funcionalidad: xxxx*
     
-    Descripción:
+    **Descripción:**
     -Pasos a seguir para reproducir el bug (puede añadir más pasos):
     1.
     2.
@@ -276,9 +276,9 @@ Finalmente, después de haber arreglado los errores trataremos de aprender de lo
 
 * PLANTILLA PARA INFORMAR DE UNA INCIDENCIA DE DOCUMENTACIÓN:
 
-    Título: *Incidencia de documentación - Sección de la documentación*
+    **Título:** *Incidencia de documentación - Sección de la documentación*
     
-    Descripción: Especificar en qué parte tenemos que mejorar la documentación y cuales son las mejoras a aplicar.
+    **Descripción:** Especificar en qué parte tenemos que mejorar la documentación y cuales son las mejoras a aplicar.
     
 
 ## Gestión del código fuente
