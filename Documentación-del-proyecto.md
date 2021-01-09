@@ -190,45 +190,45 @@ Tendremos una gran cantidad de etiquetas de las cuales algunas vienen ya predefi
 
 * **Bug**: Define a la incidencia como un error en el código que hay que arreglar para que la aplicación funcione correctamente.
 
-* Enhancement: Define el cambio especificado en la incidencia como un cambio de código funcional que mejorará o modificará el funcionamiento de una parte de la aplicación o una funcionalidad completa.
+* **Enhancement**: Define el cambio especificado en la incidencia como un cambio de código funcional que mejorará o modificará el funcionamiento de una parte de la aplicación o una funcionalidad completa.
 
-* Documentation: Define que hay información que es necesario mejorar o aportar en la documentación del proyecto.
+* **Documentation**: Define que hay información que es necesario mejorar o aportar en la documentación del proyecto.
 
-* Help Wanted: Especifica que para el cambio solicitado en esta incidencia el encargado o encargados de la misma necesitan ayuda para sacarla adelante.
+* **Help Wanted**: Especifica que para el cambio solicitado en esta incidencia el encargado o encargados de la misma necesitan ayuda para sacarla adelante.
 
-* Question: Proporciona una pregunta al equipo de desarrollo los cuales recibirán y contestarán con la mayor brevedad posible.
+* **Question**: Proporciona una pregunta al equipo de desarrollo los cuales recibirán y contestarán con la mayor brevedad posible.
 
 2. Etiqueta según la incidencia:
 
-*Invalid: Define el cambio que se solicita en la incidencia como innecesario o que es incorrecto lo que se pide.
+* **Invalid**: Define el cambio que se solicita en la incidencia como innecesario o que es incorrecto lo que se pide.
 
-*Duplicated: Define que una incidencia igual a esta ya existe y por lo tanto está duplicada y no se consideraría válida.
+* **Duplicated**: Define que una incidencia igual a esta ya existe y por lo tanto está duplicada y no se consideraría válida.
 
-*WontFix: Definirá una incidencia la cual, a pesar de poder representar un posible fallo o riesgo en el sistema, el equipo, por los motivos que tengan consideren que no se llevará a cabo este cambio.
+* **WontFix**: Definirá una incidencia la cual, a pesar de poder representar un posible fallo o riesgo en el sistema, el equipo, por los motivos que tengan consideren que no se llevará a cabo este cambio.
 
 3. Etiqueta del estado de la incidencia:
 
-*New: Indica que la incidencia se acaba de crear y todavía no se ha estudiado.
+* **New**: Indica que la incidencia se acaba de crear y todavía no se ha estudiado.
 	
-*Accepted: Indica que la incidencia, tras estudiarse, ha sido aceptada.
+* **Accepted**: Indica que la incidencia, tras estudiarse, ha sido aceptada.
 	
-*Deferred: Indica que la incidencia, tras estudiarse, ha sido aplazada.
+* **Deferred**: Indica que la incidencia, tras estudiarse, ha sido aplazada.
 
-*Rejected: Indica que la incidencia, tras estudiarse, ha sido rechazada.
+* **Rejected**: Indica que la incidencia, tras estudiarse, ha sido rechazada.
 
-*Started: Indica que se ha empezado a trabajar en dicha incidencia.
+* **Started**: Indica que se ha empezado a trabajar en dicha incidencia.
 
-*Fixed: Indica que se han implementado los cambios necesarios para arreglar lo que se nos propone en la incidencia.
+* **Fixed**: Indica que se han implementado los cambios necesarios para arreglar lo que se nos propone en la incidencia.
 
-*Verified: Indica que se ha verificado que la resolución de lo que especifica en la incidencia se ha llevado a cabo correctamente.
+* **Verified**: Indica que se ha verificado que la resolución de lo que especifica en la incidencia se ha llevado a cabo correctamente.
 
 4. Etiqueta de la prioridad de la incidencia:
 
-*Definen la prioridad de cada incidencia y son de menor a mayor prioridad **LOW, MEDIUM, HIGH** y **CRITICAL**.
+* Definen la prioridad de cada incidencia y son de menor a mayor prioridad **LOW, MEDIUM, HIGH** y **CRITICAL**.
 
 5. Etiqueta de rol:
 
-*Definen el rol encargado de tratar dicha incidencia y es importante hacerlo, para tener claro quién es el responsable. En nuestro caso, todos los integrantes del proyecto somos desarrolladores y un jefe de proyecto, por lo que las etiquetas de este tipo que tendremos disponibles son **PM** (Project Manager) y **ALL**, haciendo referencia a que todos los miembros, como desarrolladores, somos responsables de dicha incidencia.
+* Definen el rol encargado de tratar dicha incidencia y es importante hacerlo, para tener claro quién es el responsable. En nuestro caso, todos los integrantes del proyecto somos desarrolladores y un jefe de proyecto, por lo que las etiquetas de este tipo que tendremos disponibles son **PM** (Project Manager) y **ALL**, haciendo referencia a que todos los miembros, como desarrolladores, somos responsables de dicha incidencia.
 
 ### Proceso de depuración
 
@@ -258,25 +258,27 @@ Después de esto comprobaremos que el error se ha subsanado bien pasando las pru
 
 Finalmente, después de haber arreglado los errores trataremos de aprender de los mismos, para ello es importante que mientras arreglamos el código defectuoso pensemos bien qué está pasando y por qué está pasando para entender mejor el funcionamiento del sistema y de nuestro código, de esta forma seguramente podamos evitar futuros fallos o si estos suceden minimizamos su impacto en el proyecto, pues tendremos más conocimiento para tratarlos.
 
+### Plantillas
 
+* PLANTILLA PARA INFORMAR DE UNA INCIDENCIA:
 
-> PLANTILLA PARA INFORMAR DE UNA INCIDENCIA:
+`Título: *Incidencia con xxxx - Funcionalidad: xxxx*`
 
-Título: *Incidencia con xxxx - Funcionalidad: xxxx*
+`Descripción:`
+`-Pasos a seguir para reproducir el bug (puede añadir más pasos):`
+`1.`
+`2.`
+`3.`
 
-Descripción:
--Pasos a seguir para reproducir el bug (puede añadir más pasos):
-1.
-2.
-3.
+`-Salida esperada y qué salida ha obtenido.`
 
--Salida esperada y qué salida ha obtenido.
+`-Información adicional.`
 
--Información adicional.
+* PLANTILLA PARA INFORMAR DE UNA INCIDENCIA DE DOCUMENTACIÓN:
 
-> PLANTILLA PARA INFORMAR DE UNA INCIDENCIA DE DOCUMENTACIÓN:
+`Título: *Incidencia de documentación - Sección de la documentación*`
 
-Título: *Incidencia con xxxx - Funcionalidad: xxxx*
+`Descripción: Especificar en qué parte tenemos que mejorar la documentación y cuales son las mejoras a aplicar.`
 
 
 ## Gestión del código fuente
