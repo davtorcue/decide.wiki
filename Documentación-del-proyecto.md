@@ -291,7 +291,7 @@ El proyecto Decide se desarrolla en base al lenguaje Python y gestionamos todo s
 Diseñaremos un formato estándar y de carácter propio para nuestro proyecto. Mantener una estructura formal y continua en el uso de commits es imprescindible para la implementación de cualquier producto software que requiera la intervención de un equipo de dasarrollo. Para ello hemos creado una plantilla con el fin de seguir una serie de pautas a la hora de realizar un commit por parte de cualquier miembro del equipo, atendiendo a las distintas posibilidades que nos ofrece dicho proceso.
 Para comenzar, el comando utilizado es el que aporta la herramienta GitHub, git commit –m “{mensaje}”. Nos centraremos en el diseño del elemento “mensaje” para poder implantar la estructura anteriormente comentada. El patrón a seguir es el siguiente:
 
--Type: Es el primer componente del mensaje. Indicará el tipo de cambio se realizará tras completar el commit. Este elemento lo componen una serie de etiquetas que se marcarán en mayúsculas, a ser así:
+1. Type: Es el primer componente del mensaje. Indicará el tipo de cambio se realizará tras completar el commit. Este elemento lo componen una serie de etiquetas que se marcarán en mayúsculas, a ser así:
 
 *  ADD: Indica que el commit aportará una nueva funcionalidad o parte de la misma, completando de forma continua el proyecto software.
 *  REFACTOR: Indica que el commit servirá para refactorizar el código o bien para incluir alguna mejora que complete la funcionalidad.
@@ -299,9 +299,9 @@ Para comenzar, el comando utilizado es el que aporta la herramienta GitHub, git 
 *  pleno proceso de desarrollo.
 *  TEST: Indica que el commit aportará pruebas para testear las distintas funciones que se han ido añadiendo a nuestro sistema Decide.
 
--Subject: Es el segundo componente del mensaje. Se considera una descripción en lo que respecta al commit, indicando en pocas palabras el cambio realizado. Se permitirá un máximo de 100 caracteres (aproximadamente).
+2. Subject: Es el segundo componente del mensaje. Se considera una descripción en lo que respecta al commit, indicando en pocas palabras el cambio realizado. Se permitirá un máximo de 100 caracteres (aproximadamente).
 
--Content: Es el ultimo componente del mensaje y sólo se utilizará en caso necesario, puesto que los cambios sean significativos y se considere oportuno detallar de forma más completa que lo explicado en el “Subject”. Se permitirá un máximo de 500 caracteres (aproximadamente).
+3. Content: Es el ultimo componente del mensaje y sólo se utilizará en caso necesario, puesto que los cambios sean significativos y se considere oportuno detallar de forma más completa que lo explicado en el “Subject”. Se permitirá un máximo de 500 caracteres (aproximadamente).
 
 A través de esta guía podremos seguir un esquema estructural que permitirá describir de forma concisa los cambios realizados por cada miembro del grupo, aportando una clase (Type), una descripción (Subject) y si es necesario un cuerpo (Content). Vamos a comprobar cómo quedaría con un ejemplo sencillo:
 
