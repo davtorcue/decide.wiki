@@ -299,9 +299,9 @@ Para comenzar, el comando utilizado es el que aporta la herramienta GitHub, git 
 *  pleno proceso de desarrollo.
 *  TEST: Indica que el commit aportará pruebas para testear las distintas funciones que se han ido añadiendo a nuestro sistema Decide.
 
-2. Subject: Es el segundo componente del mensaje. Se considera una descripción en lo que respecta al commit, indicando en pocas palabras el cambio realizado. Se permitirá un máximo de 100 caracteres (aproximadamente).
+2. Subject: Es el segundo componente del mensaje. Se considera una descripción en lo que respecta al commit, indicando en pocas palabras el cambio realizado. Se permitirá un máximo de 100 caracteres (aproximadamente). Las mediciones en caracteres son orientativas, para seguir el esquema de forma más general, esto es, no se tomará por incorrecto un commit que supere dicho límite, intentando cumplir siempre con las medidas propuestas para el uso correcto de esta guía.
 
-3. Content: Es el ultimo componente del mensaje y sólo se utilizará en caso necesario, puesto que los cambios sean significativos y se considere oportuno detallar de forma más completa que lo explicado en el “Subject”. Se permitirá un máximo de 500 caracteres (aproximadamente).
+3. Content: Es el ultimo componente del mensaje y sólo se utilizará en caso necesario, puesto que los cambios sean significativos y se considere oportuno detallar de forma más completa que lo explicado en el “Subject”. Evidentemente se dejará a elección del propio miembro del equipo, con el fin de no generalizar la necesidad de completar el commit con este elemento. Se permitirá un máximo de 500 caracteres (aproximadamente).
 
 A través de esta guía podremos seguir un esquema estructural que permitirá describir de forma concisa los cambios realizados por cada miembro del grupo, aportando una clase (Type), una descripción (Subject) y si es necesario un cuerpo (Content). Vamos a comprobar cómo quedaría con un ejemplo sencillo:
 
