@@ -1,4 +1,4 @@
-# Decide-Guadalhorce-Cabina
+## # Decide-Guadalhorce-Cabina
 
 * Grupo 2
 * Curso escolar: 2020/2021
@@ -284,10 +284,10 @@ Finalmente, después de haber arreglado los errores trataremos de aprender de lo
 ## Gestión del código fuente
 En este apartado trataremos la gestión del código fuente que ha tenido el equipo de desarrollo. Trataremos las distintas herramientas que utilizaremos para trabajar, como empleamos dichas herramientas de forma específica en nuestro proyecto y como hemos gestionado la organización en base a las funcionalidades que tenemos que implementar, también denominado cambios. Empezaremos hablando de las principales herramientas relacionadas con la gestión del código, además incluiremos una guía que seguirán todos los miembros del equipo para ir subiendo los distintos cambios al repositorio principal. Por último marcaremos los pasos para tratar un commit particular desde que se desarrolla la parte funcional hasta que está subida a la rama de trabajo (Usage Model).
 
-###Herramientas y Software.
+### Herramientas y Software.
 El proyecto Decide se desarrolla en base al lenguaje Python y gestionamos todo su código en la conocida herramienta GitHub. Este repositorio nos facilitará el desarrollo en base a su proyección en ramas, que nos servirá para tratar el código de forma clara y limpia, impidiendo conflictos de gestión entre miembros del equipo.
 
-###Guía para el uso de git commit
+### Guía para el uso de git commit
 Diseñaremos un formato estándar y de carácter propio para nuestro proyecto. Mantener una estructura formal y continua en el uso de commits es imprescindible para la implementación de cualquier producto software que requiera la intervención de un equipo de dasarrollo. Para ello hemos creado una plantilla con el fin de seguir una serie de pautas a la hora de realizar un commit por parte de cualquier miembro del equipo, atendiendo a las distintas posibilidades que nos ofrece dicho proceso.
 Para comenzar, el comando utilizado es el que aporta la herramienta GitHub, git commit –m “{mensaje}”. Nos centraremos en el diseño del elemento “mensaje” para poder implantar la estructura anteriormente comentada. El patrón a seguir es el siguiente:
 
@@ -309,7 +309,7 @@ git commit –m “Type: ADD; Subject: Se añade función de votación múltiple
 
 En este caso no ha sido necesario añadir el apartado “Content” puesto que directamente se han podido indicar los cambios con claridad en “Subject”.
 
-###Usage Model
+### Usage Model
 Nuestro equipo desarrollará tres funciones adicionales, o cambios, que harán del proyecto Decide una herramienta más cómoda, aportando distintas soluciones a la propuesta original. Para su desarrollo nos organizaremos de la siguiente manera. Los seis miembros del equipo formarán tres parejas de forma aleatoria (por sorteo), una para cada función a añadir. Gracias a GitHub, podemos crear tres nuevas ramas, una para cada subgrupo que utilizara cada una de las parejas en sus respectivos sistemas, optimizando la herramienta de repositorios.  Procederemos a clonar el repositorio original (git clone) y crear tres nuevas ramas con prefijo “guadalhorce” (nuestro nombre de equipo) seguido de un guion y un sufijo que definirá el cambio propuesto, a su vez, “guadalhorce-multiquestion”, “guadalhorce-preferences”, “guadalhorce-yesno”. Para ello utilizaremos el comando “git checkout –b <nombre>”. Ejemplo:
 git checkout –b guadalhorce-multiquestion
 Con las tres ramas creadas, y tras realizar un “git pull” para actualizar los distintos repositorios, comenzaría el proceso de desarrollo en el que cada subgrupo va implementando sus cambios. En el siguiente apartado “Gestión de la construcción e integración continua” detallaremos mejor como vamos implantando los cambios poco a poco y seguimos las reglas necesarias para una práctica correcta de la integración continua.
