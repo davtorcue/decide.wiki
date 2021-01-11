@@ -305,7 +305,7 @@ Para comenzar, el comando utilizado es el que aporta la herramienta GitHub, git 
 
 A través de esta guía podremos seguir un esquema estructural que permitirá describir de forma concisa los cambios realizados por cada miembro del grupo, aportando una clase (Type), una descripción (Subject) y si es necesario un cuerpo (Content). Vamos a comprobar cómo quedaría con un ejemplo sencillo:
 
-git commit –m “Type: ADD; Subject: Se añade función de votación múltiple”
+> git commit –m “Type: ADD; Subject: Se añade función de votación múltiple”
 
 En este caso no ha sido necesario añadir el apartado “Content” puesto que directamente se han podido indicar los cambios con claridad en “Subject”.
 
