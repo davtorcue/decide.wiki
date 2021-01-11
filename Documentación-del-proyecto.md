@@ -293,11 +293,11 @@ Para comenzar, el comando utilizado es el que aporta la herramienta GitHub, git 
 
 -Type: Es el primer componente del mensaje. Indicará el tipo de cambio se realizará tras completar el commit. Este elemento lo componen una serie de etiquetas que se marcarán en mayúsculas, a ser así:
 
-  *ADD: Indica que el commit aportará una nueva funcionalidad o parte de la misma, completando de forma continua el proyecto software.
-  *REFACTOR: Indica que el commit servirá para refactorizar el código o bien para incluir alguna mejora que complete la funcionalidad.
-  *DELETE: Indica que el commit eliminará contenido en el repositorio, ya sea por innecesaridad del mismo o por la variación en el plan de cambios en 
-  pleno proceso de desarrollo.
-  *TEST: Indica que el commit aportará pruebas para testear las distintas funciones que se han ido añadiendo a nuestro sistema Decide.
+*  ADD: Indica que el commit aportará una nueva funcionalidad o parte de la misma, completando de forma continua el proyecto software.
+*  REFACTOR: Indica que el commit servirá para refactorizar el código o bien para incluir alguna mejora que complete la funcionalidad.
+*  DELETE: Indica que el commit eliminará contenido en el repositorio, ya sea por innecesaridad del mismo o por la variación en el plan de cambios en 
+*  pleno proceso de desarrollo.
+*  TEST: Indica que el commit aportará pruebas para testear las distintas funciones que se han ido añadiendo a nuestro sistema Decide.
 
 -Subject: Es el segundo componente del mensaje. Se considera una descripción en lo que respecta al commit, indicando en pocas palabras el cambio realizado. Se permitirá un máximo de 100 caracteres (aproximadamente).
 
