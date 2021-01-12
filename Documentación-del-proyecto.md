@@ -34,7 +34,16 @@
 Se trata de un proyecto de un solo equipo, no hay integración con otros grupos.
 
 ## Descripción del sistema
-Decide es una aplicación de votación desarrollada por wadobo y adaptada por los profesores de la ETSII. Esta aplicación funciona de la siguiente manera
+Decide es una aplicación de votación desarrollada por wadobo y adaptada por los profesores de la ETSII. Este proyecto implementa una plataforma de voto electrónico seguro. Nuestro grupo pretende ampliar las opciones de creación de votaciones con los cambios que se describen más abajo en este mismo apartado. El proyecto se divide en subsistemas desacoplados entre ellos. Esto ha sido de gran ayuda a la hora de realizar los cambios pertinentes de código para añadir las nuevas funcionalidades, puesto que solo necesitábamos modificar algunas funcionalidades y la división entre subsistemas ha permitido que solo tuviéramos que tocar el código necesario. A continuación se mostrará una lista de todos los subsistemas que se encuentran en decide con una breve descripción de los mismos, y se marcarán en negrita aquellos que hayamos modificado:
+- Autenticación: subsistema de autenticación de votantes.
+- Censo: subsistema que gestiona las personas que pueden votar en una votación.
+- **Votaciones**: subsistema que gestiona las propias votaciones. Están compuestas por **preguntas*** entre otros elementos.
+- **Cabina de votación**: subsistema encargado de mostrar la interfaz de voto.
+- Almacenamiento de votos (cifrados): Subsistema que almacena los votos cifrados en una base de datos, con la relación directa entre votante y voto
+- Recuento/MixNet: Susbsistema que se encarga de la parte criptográfica de una votación.
+- Post-procesado: subsistema encargado de traducir la lista de números que queda tras el recuento a un resultado coherente con el tipo de votación.
+- Visualización de resultados: subsistema encargado de mostrar los datos resultantes del post-procesado de una manera gráfica.
+*a pesar de no ser un subsistema l consideramos importante puesto que se toca en los cambios presentados por el equipo
 
 
 Los principales cambios que se plantean para el proyecto son:
@@ -44,19 +53,19 @@ Los principales cambios que se plantean para el proyecto son:
 - Implementar un cliente para móvil
 
 ### Añadir una interfaz de Sí/No.
-Para llevar a cabo esta funcionalidad planteamos añadir una opción en las preguntas para hacerlas de este tipo. Lo que implicaría hacer una pregunta de este tipo sería la imposibilidad de añadir ninguna opción a la pregunta (puesto que consideramos que añadir más opciones a una pregunta de sí o no es algo con poco sentido), y que al guardar la pregunta se añadirán automáticamente dos opciones, una de sí y una de no.
+Para llevar a cabo esta funcionalidad planteamos añadir una opción en las preguntas para hacerlas de este tipo. Lo que implica hacer una pregunta de este tipo es la imposibilidad de añadir ninguna opción a la pregunta (puesto que consideramos que añadir más opciones a una pregunta de sí o no es algo con poco sentido), y que al guardar la pregunta se añadirán automáticamente dos opciones, una de sí y una de no.
 Subsistemas afectados: Votaciones.
 
 ### Añadir una interfaz de varias preguntas en una misma votación
-Para llevar a cabo esta funcionalidad, se plantea cambiar el modelo de votación, de tal manera que ahora estas puedan albergar más de una pregunta por cada votación. Esto supondrá realizar también cambios en el voting serializer para que admita un conjunto de preguntas en vez de sol una, y también en el booth puesto que este cambio no se puede tratar con la infraestructura que tenemos de base en decide.
+Para llevar a cabo esta funcionalidad, se plantea cambiar el modelo de votación, de tal manera que ahora estas puedan albergar más de una pregunta por cada votación y estas preguntas puedan contestarse por la misma persona de una vez. Esto supondrá realizar cambios en el voting serializer para que la votación admita un conjunto de preguntas en vez de solo una, y también en la interfaz de la cabina (booth) puesto que este cambio no se puede mostrar con la cabina que trae de base decide, además se han hecho cambios en la manera de enviar los datos desde la cabina debido a problemas con el sistema de encriptación para recibir un array como parámetro. Por ello se han tenido que almacenar los datos de la votación con varias preguntas en un único número o string numérico que sí que puede aceptar el algoritmo base de encriptación. Sin embargo el procesado de datos no se ha modificado y por ello as votaciones multipregunta no son funcionales.
 Subsistemas afectados: Votaciones, cabina de votaciones, visualización de resultados.
 
 ### Añadir una interfaz de votación por preferencia
-Para realizar esta funcionalidad hemos planteado que en las votaciones se cojan las respuestas de todas las opciones puesto que éstas tendrán una numeración no menor de 1 y no mayor del número de opciones para representar la preferencia. Se planifican cambios en la manera de encriptar los datos de este tipo de votación para obtener el voto y en la manera de contar los votos puesto que no se contarán votos como tal si no los números de cada una de las opciones.
+Esta funcionalidad se ha implementado de la siguiente manera: Se seleccionará al crear una pregunta si es del tipo preferencia y al añadir esta pregunta a una votación y el votante votar, se le pondrá una interfaz distinta a la habitual en la que tendrá que ordenar por preferencia las opciones de la pregunta mediante varios campos de selección con todas ellas. Esto se ha implementado modificando la cabina, las votaciones y las preguntas puesto que las preguntas debían contener el atributo de preferencia y las votaciones deben admitir varias respuestas simultáneas. También se ha tenido que modificar la cabina para poder presentar de manera correcta la votación y poder pasar los datos al resto de partes del proyecto de manera correcta. Ha habido problemas similares a los de las votaciones con varias preguntas, debido todo a la encriptación, pero se ha podido solventar de manera similar a como se solucionó el anterior problema
 Subsistemas afectados: Votaciones, cabina de votaciones, visualización de resultados.
 
 ### Implementar un cliente para móvil
-Esta es la funcionalidad que se plantea más complicada, sin embargo es aquella en la que el equipo trabajará al completo en ella. Este punto es el de mayor incertidumbre
+Tras varios contratiempos y dificultades inesperadas, el grupo decidió no llevar a cabo la implementación de esta funcionalidad para así poder gestionar mejor el resto de partes del proyecto que no tienen que ver con el código.
 
 ## Visión global del proceso de desarrollo
 En esta sección vamos a explicar cómo se ejecutaría un proceso de desarrollo en nuestro equipo, para ello hablaremos de dos partes, una sobre la organización del equipo y otra sobre la propia implementación del código. En nuestro caso no vamos a colaborar con otros grupos para nuestro subsistema y, por tanto, solo vamos a desarrollar la parte de decide-cabina. 
