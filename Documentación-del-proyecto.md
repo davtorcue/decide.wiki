@@ -39,11 +39,12 @@ Decide es una aplicación de votación desarrollada por wadobo y adaptada por lo
 - Censo: subsistema que gestiona las personas que pueden votar en una votación.
 - **Votaciones**: subsistema que gestiona las propias votaciones. Están compuestas por **preguntas*** entre otros elementos.
 - **Cabina de votación**: subsistema encargado de mostrar la interfaz de voto.
-- Almacenamiento de votos (cifrados): Subsistema que almacena los votos cifrados en una base de datos, con la relación directa entre votante y voto
-- Recuento/MixNet: Susbsistema que se encarga de la parte criptográfica de una votación.
+- Almacenamiento de votos (cifrados): subsistema que almacena los votos cifrados en una base de datos, con la relación directa entre votante y voto
+- Recuento/MixNet: susbsistema que se encarga de la parte criptográfica de una votación.
 - Post-procesado: subsistema encargado de traducir la lista de números que queda tras el recuento a un resultado coherente con el tipo de votación.
 - Visualización de resultados: subsistema encargado de mostrar los datos resultantes del post-procesado de una manera gráfica.
-*a pesar de no ser un subsistema l consideramos importante puesto que se toca en los cambios presentados por el equipo
+
+*A pesar de no ser un subsistema lo consideramos importante puesto que se toca en los cambios presentados por el equipo y por ello está marcado en negrita.
 
 
 Los principales cambios que se plantean para el proyecto son:
