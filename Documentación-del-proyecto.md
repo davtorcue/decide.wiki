@@ -515,6 +515,8 @@ y utillizando el fichero `docker-compose.yml`:
          config:
            - subnet: 10.5.0.0/16
 
+En el que se añadió la orden para ejecutar las migraciones del sistema, además de cambiar la imagen del contenedor _decide-web_, para que use la imagen desarrollada por el grupo.
+
 
 Para el despliegue en **Heroku** /***TO DO***/
 
