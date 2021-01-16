@@ -422,7 +422,8 @@ El despliegue de nuestra aplicación se realizará de tres formas distintas:
 * En remoto con Docker.
 * En remoto con Heroku.
 
-Para el despliegue en *Docker*, lo primero a hacer es crear una imagen actualizada de nuestro sistema. Para esto, usamos de base el fichero `Dockerfile` de la asignatura. A continuación mostramos el fichero resultante:
+Para el despliegue en **Docker**, lo primero a hacer es crear una imagen actualizada de nuestro sistema. Para esto, usamos de base el fichero `Dockerfile` de la asignatura. A continuación mostramos el fichero resultante:
+   
     from python:3.7-alpine
 
     RUN apk add --no-cache git postgresql-dev gcc libc-dev
@@ -448,10 +449,13 @@ Para el despliegue en *Docker*, lo primero a hacer es crear una imagen actualiza
     #CMD ["gunicorn", "-w 5", "decide.wsgi", "--timeout=500", "-b 0.0.0.0:5000"]
 
 En este fichero se ha cambiado la version de alpine para /***TODO***/ y el repositorio del grupo, que es el que debemos utilizar para descargar nuestro código. La nueva imagen se crea con el comando: 
+
      docker build -t guadalhorce:v1 .
 
 A continuación, levantamos el entorno con el comando:
+
     docker-compose up
+
 y utillizando el fichero `docker-compose.yml`:
 
     version: '3.4'
@@ -512,7 +516,7 @@ y utillizando el fichero `docker-compose.yml`:
            - subnet: 10.5.0.0/16
 
 
-Para el despliegue en *Heroku* /***TO DO***/
+Para el despliegue en **Heroku** /***TO DO***/
 
 ## Ejercicio de propuesta de cambio
 
