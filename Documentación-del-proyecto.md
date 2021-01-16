@@ -414,6 +414,18 @@ Mediante estos indicadores, el equipo considera que se puede brindar un código 
 
 ## Gestión de liberaciones, despliegue y entregas
 
+Gestión de liberaciones???? /***TO DO***/
+
+El despliegue de nuestra aplicación se realizará de tres formas distintas:
+
+* En local, con un entorno virtual para los requerimientos necesarios para la ejecución y para conseguir implementar los cambios que se iban realizando en el proyecto (Esto se puede ver con más detalle en entorno de desarrollo).
+* En remoto con Docker.
+* En remoto con Heroku.
+
+Para el despliegue en *Docker*, hemos tenido que modificar algunos de los archivos originales del repositorio decide, ya que, en un principio, el docker-y
+
+Para el despliegue en *Heroku* /***TO DO***/
+
 ## Ejercicio de propuesta de cambio
 
 ## Conclusiones y trabajo futuro
