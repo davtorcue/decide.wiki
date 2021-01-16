@@ -393,7 +393,19 @@ Para integrar esta herramienta con travis, es necesario obtener en Codacy una Pr
 
 /***TODO: incorporar archivo .yaml ***/
 
-/***TODO: 5 indicadores de calidad de los builds ***/
+En cuanto a los *indicadores de calidad de los builds*, comprobaremos que:
+*No haya duplicaciones de código
+*No haya variables ni métodos que no se usan
+*La cobertura de los tests sea igual o mayor al x%
+*Que el código esté limpio
+*sLoC
+Para realizar todas estas comprobaciones usaremos la herramienta Codacy. Esta herrmienta nos indica:
+*Los bloques de código duplicado, de forma que eliminaremos el número de líneas, lo que evitará que crezca la entropía en nuestro sistema y por consecuente, se haga más complejo innecesariamente. 
+*Tanto las variables como los métodos que no se usan, lo que aprovecharemos para eliminarlos y así conseguir eliminar más líneas de código innecesarias y seguir disminuyendo la entropía en nuestro sistema.
+*La cobertura de nuestros tests. Es importante que nuestros tests cubran la mayor parte del código posible, sobre todo en cuanto nuestros cambios de incrementos funcionales para así poder asegurar una buena calidad de código.
+*La limpieza del código vendrá dada por la cantidad de espacios en blanco que podemos encontrarnos, además de comentarios y cómo están hechas, es decir, que estén en una misma linea de código.
+*Método sLoC ------→ TODO
+Mediante estos indicadores, el equipo considera que se puede brindar un código de calidad.
 
 
 ## Gestión de liberaciones, despliegue y entregas
