@@ -333,16 +333,16 @@ Para explicar el proceso que seguiremos para garantizar la integración continua
 * _guadalhorce-multiquestion_
 * _guadalhorce-yesno_
 * _guadalhorce-preferences_
-* _ULTIMA RAMA_
 
 El proceso de integración continua que se usará será el siguiente:
-1. Una de las ramas se mergeará con la rama _develop-guadalhorce_ mediante un pull-request.
-2. Un día después, se mergeará otra de las ramas con _develop-guadalhorce_, y se solucionarán los errores que puedan surgir.
-3. Se repite el paso dos, hasta que todas las funcionalidades estén integradas en la rama _develop-guadalhorce_ y todos lo fallos estén corregidos.
+1. Para comenzar con la integración, una de las ramas, en la que haya algún incremento funcional, será mergeada con la rama _develop-guadalhorce_ mediante un pull-request.
+2. Las otras ramas actualizarán su código haciendo un merge de la rama _develop-guadalhorce_ a la suya propia, y corregirán posibles fallos o errores que se puedan dar.
+3. Cuando se considere, que en alguna de las ramas hay un incremento funcional significativo, se realizará de nuevo un merge a la rama _develop-guadalhorce_, y el resto del equipo volverá a realizar lo anteriormente descrito en el paso 2.
+4. Se seguirá este proceso de esquema paso 3-paso 2, para garantizar que el código quede completamente integrado.
 
 De esta forma, se estará integrando el código continuamente. Además se estarán solucionando los problemas o incongruencias que puedan surgir, de forma que evitamos combinar distintos subsistemas de golpe y encontrarnos todos los problemas de integrarlos así. 
 
-Cabe destacar que en este proceso también cabe la posibilidad de que en un mismo día se realicen más de un merge, según el equipo considere conveniente. Además será necesario que, aunque el código a mergear no pase las pruebas, y por lo tanto no se recomiende aceptar la pull-request, ésta se acepte, ya que de otra forma, sería imposible ir realizando esta integración continua.
+Cabe destacar que cada día, al menos una rama, debe ser mergeada con _develop-guadalhorce_, aunque existe la posibilidad de que esto no se dé algún dia, por razones como que el equipo considere que en ninguna de las ramas hay incrementos funcionales significativos.También se puede dar el escenario en el que en un mismo día se realicen más de un merge, según el equipo considere conveniente. Además será necesario que, aunque el código a mergear no pase las pruebas, y por lo tanto no se recomiende aceptar la pull-request, ésta se acepte, ya que de otra forma, sería imposible ir realizando esta integración continua.
 
 _Herramientas:_
 * _Trello_
@@ -353,11 +353,11 @@ _Herramientas:_
 
 Estas herramientas serán usadas de la siguiente forma:
 
-**Trello** será usado como la herramienta para la gestión del proyecto, lo que nos permitirá definir todas las tareas a realizar, asignarlas y llevar un control sobre su estado. Existen tres listas en las que se puede seguir el estado de cada tarea. Estas listas son: la lista de tareas, la lista de tareas en proceso y la lista de tareas hechas. Además, Se han definido dos tipos de tareas: las tareas de documentación y las tareas de desarrollo. En cuanto a las tareas de documentación cada miembro del equipo llevará a cabo una, aunque siempre estas serán supervisadas por el resto del equipo. En cuanto a las tareas de desarrollo, como se ha dicho anteriormente, cada una será llevada a cabo por una pareja de miembros del eqiopo.
+**Trello** será usado como la herramienta para la gestión del proyecto, lo que nos permitirá definir todas las tareas a realizar, asignarlas y llevar un control sobre su estado. Existen tres listas en las que se puede seguir el estado de cada tarea. Estas listas son: la lista de tareas, la lista de tareas en proceso y la lista de tareas hechas. Además, Se han definido dos tipos de tareas: las tareas de documentación y las tareas de desarrollo. En cuanto a las tareas de documentación cada miembro del equipo llevará a cabo una, aunque siempre estas serán supervisadas por el resto del equipo. En cuanto a las tareas de desarrollo, como se ha dicho anteriormente, cada una será llevada a cabo por una pareja de miembros del equipo.
 
-**GitHub** será usado como repositorio, de forma que, como se ha mencionado anteriormente, mediante ramas, el equipo pueda tener todo el código en un mismo sitio y también pueda ir controlando los cambios que se han ido produciendo. Además, gracias a el uso de GitHub vamos a poder usar otras herramientas de gran ayuda, como son Travis o Codacy.
+**GitHub** será usado como repositorio, de forma que, como se ha mencionado anteriormente, mediante ramas, el equipo pueda tener todo el código en un mismo sitio y también pueda ir controlando los cambios que se han ido produciendo. También realizaremos el proceso de integración mediante esta herramienta y los pull-requests. Además, gracias a el uso de GitHub vamos a poder usar otras herramientas de gran ayuda, como son Travis o Codacy. Por último también haremos uso de esta herramienta para la gestión de incidencias, de forma que, a partir del tablero proporcionado por git, podamos crear issues e ir moviéndolas segun su estado. 
 
-**Travis** controlará los builds, y que el código de las ramas pase todas las pruebas, de forma que no se creen dependencias, incongruencias, o haya segmentos de código repetido entre la rama específica y la rama principal (master). Cada vez que se haga un push de cualquiera de las ramas al repositorio, travis lanzará un build. Además, una vez hechos los cambios pertinentes a la rama y que se quieran mergear con el código, se dispondrá a solicitar la pull request a la rama con la que se quiera mergear, lo que también disparará un build en travis, el cuál estará disponible para que el jefe de proyecto lo vea y decida si aceptar o no la pull request.
+**Travis** controlará los builds, y que el código de las ramas pase todas las pruebas, de forma que no se creen dependencias, incongruencias, o haya segmentos de código repetido entre la rama específica y la rama principal (master). Cada vez que se haga un push de cualquiera de las ramas al repositorio, travis lanzará un build. Además, una vez hechos los cambios pertinentes a la rama y que se quieran mergear con el código, se dispondrá a solicitar la pull request a la rama con la que se quiera mergear, lo que también disparará un build en travis, el cuál estará disponible para que el jefe de proyecto lo vea y decida si aceptar o no la pull request en la rama _develop-guadalhorce_. Cabe destacar que no siempre será el jefe de proyecto el encargado de aceptar las pull requests, ya que cuando se considere necesario para seguir con el trabajo y el jefe de equipo no esté presente, podrá hacerlo cualquier otro miembro del equipo.
 
 Para la integración de Travis con GitHub, necesitamos que nuestro proyecto contenga un archivo .yaml. En este archivo, se deben especificar las fases para el build. Estas fases son las que se muestran a continuación: 
 
