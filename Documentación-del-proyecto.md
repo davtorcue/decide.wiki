@@ -405,8 +405,8 @@ Para realizar todas estas comprobaciones usaremos la herramienta Codacy. Esta he
 
 * Los bloques de código duplicado, de forma que eliminaremos el número de líneas, lo que evitará que crezca la entropía en nuestro sistema y por consecuente, se haga más complejo innecesariamente. 
 * Tanto las variables como los métodos que no se usan, lo que aprovecharemos para eliminarlos y así conseguir eliminar más líneas de código innecesarias y seguir disminuyendo la entropía en nuestro sistema.
-* La cobertura de nuestros tests. Es importante que nuestros tests cubran la mayor parte del código posible, sobre todo en cuanto nuestros cambios de incrementos funcionales para así poder asegurar una buena calidad de código.
-* La limpieza del código vendrá dada por la cantidad de espacios en blanco que podemos encontrarnos, además de comentarios y cómo están hechas, es decir, que estén en una misma linea de código.
+* La cobertura de nuestros tests. Es importante que nuestros tests cubran la mayor parte del código posible, sobre todo en cuanto nuestros cambios de incrementos funcionales para así poder asegurar que se cumplen los requisitos funcionales, así como la estabilidad del código.
+* La limpieza del código que vendrá dada por la cantidad de espacios en blanco que podemos encontrarnos, además de comentarios y cómo están hechos dichos comentarios, como por ejemplo, si están en una misma linea.
 * Método sLoC ------→ TODO
 
 Mediante estos indicadores, el equipo considera que se puede brindar un código de calidad.
@@ -422,7 +422,95 @@ El despliegue de nuestra aplicación se realizará de tres formas distintas:
 * En remoto con Docker.
 * En remoto con Heroku.
 
-Para el despliegue en *Docker*, hemos tenido que modificar algunos de los archivos originales del repositorio decide, ya que, en un principio, el docker-y
+Para el despliegue en *Docker*, lo primero a hacer es crear una imagen actualizada de nuestro sistema. Para esto, usamos de base el fichero `Dockerfile` de la asignatura. A continuación mostramos el fichero resultante:
+    from python:3.7-alpine
+
+    RUN apk add --no-cache git postgresql-dev gcc libc-dev
+    RUN apk add --no-cache gcc g++ make libffi-dev python3-dev build-base
+
+    RUN pip install gunicorn
+    RUN pip install psycopg2
+    RUN pip install ipdb
+    RUN pip install ipython
+
+    WORKDIR /app
+
+    RUN git clone https://github.com/davtorcue/decide.git .
+    RUN pip install -r requirements.txt
+
+    WORKDIR /app/decide
+
+    # local settings.py
+    ADD docker-settings.py /app/decide/local_settings.py
+
+    RUN ./manage.py collectstatic
+
+    #CMD ["gunicorn", "-w 5", "decide.wsgi", "--timeout=500", "-b 0.0.0.0:5000"]
+
+En este fichero se ha cambiado la version de alpine para /***TODO***/ y el repositorio del grupo, que es el que debemos utilizar para descargar nuestro código. La nueva imagen se crea con el comando: 
+     docker build -t guadalhorce:v1 .
+
+A continuación, levantamos el entorno con el comando:
+    docker-compose up
+y utillizando el fichero `docker-compose.yml`:
+
+    version: '3.4'
+
+    services:
+      db:
+        restart: always
+        container_name: decide_db
+        image: postgres:10.15-alpine
+        volumes:
+          - db:/var/lib/postgresql/data
+        networks:
+          - decide
+        environment:
+          - POSTGRES_PASSWORD=postgres
+      web:
+        restart: always
+        container_name: decide_web
+        image: guadalhorce:v1
+        build: .
+        command: ash -c "echo y | python manage.py makemigrations --merge && ./manage.py migrate && gunicorn -w 5 decide.wsgi --timeout=500 -b 0.0.0.0:5000"
+        expose:
+          - "5000"
+        volumes:
+          - static:/app/static
+        depends_on:
+          - db
+        networks:
+          - decide
+      nginx:
+        restart: always
+        container_name: decide_nginx
+        image: decide_nginx:latest
+        build:
+            context: .
+            dockerfile: Dockerfile-nginx
+        volumes:
+          - static:/app/static
+        ports:
+          - "8000:80"
+        depends_on:
+          - web
+        networks:
+          - decide
+
+    volumes:
+      static:
+        name: decide_static
+      db:
+        name: decide_db
+
+    networks:
+      decide:
+        driver: bridge
+        ipam:
+         driver: default
+         config:
+           - subnet: 10.5.0.0/16
+
 
 Para el despliegue en *Heroku* /***TO DO***/
 
