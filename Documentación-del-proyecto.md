@@ -19,16 +19,52 @@
 
 # Documento del desarrollo
 ## Resumen ejecutivo
+El equipo de desarrollo guadalhorce-decide acordó basar el desarrollo de su proyecto en la cabina (booth) de la aplicación Decide, realizando principalmente mejoras para la creación de votaciones de diferentes tipos, con el fin de poder acceder a un público mayor. Entre estas mejoras se encuentran el diseño de una cabina de votación de tipo sí/no, la posibilidad de realizar varias votaciones diferentes desde una misma cabina, e implementación de una cabina que permitiese realizar preguntas según un orden de preferencia. 
+
+Además de estas tres funcionalidades, se planteó una cuarta, implementar un cliente de escritorio de móvil para la cabina, que, como explicaremos más adelante, no pudo llegarse a realizar.
+
+Nos centraremos ahora en analizar las tres funcionalidades principales, y las dificultades encontradas durante su desarrollo:
+
+* **Votación de tipo sí/no**
+
+Esta funcionalidad permite realizar una votación con dos opciones diferentes, de manera automática, marcando únicamente una casilla a la hora de crear una pregunta (question). Además de esta funcionalidad, debíamos imposibilitar la creación de opciones en el caso de  que se señalase como tipo sí/no.
+La implementación, si no fue sencilla por el proceso de aprendizaje del lenguaje y el framework, se pudo realizar con relativa rapidez, dando una cabina con un aspecto limpio y claro según las exigencias.
+
+* **Votación “multiquestion”**
+
+Esta funcionalidad planteaba retos, pues el equipo no podía quedarse únicamente en la cabina, debía modificar los modelos para que el sistema pudiera asociar en la base de datos varias preguntas. El proceso fue largo, ya que exigía un estudio del funcionamiento interno de Decide. 
+El resultado final se ajustó perfectamente a las exigencias del equipo, pero creó nuevos retos para el desarrollo del resto de funcionalidades, así como algunas limitaciones a la hora de crear cierta combinación de preguntas.
+
+* **Votación de tipo preferencia**
+
+El equipo sabía que la elección de esta funcionalidad plantearía un reto considerable, pues remodelaba el concepto de votación que Decide planteaba. El desarrollo de esta aplicación pasó por varios procesos, hasta que, finalmente, tanto los encargados de esta funcionalidad como el resto, acordó dar un nuevo enfoque al concepto de votación. 
+Se desarrollaría un sistema que enviase un array con el número de identificación de cada una de las opciones, y un array incluido dentro de este mismo con el orden de las preferencias marcadas por el votante.
+El equipo invirtió una gran parte de su esfuerzo en la implementación de un sistema que gestionase las votaciones, de manera que pudieran visualizarse posteriormente de manera correcta. El proceso incluía procesos de encriptado , postprocesado y visualización, por lo que se decidió únicamente centrarse en la estructura de la cabina, dejando al sistema preparado para un futuro desarrollo de la implementación completa de las funcionalidades dentro de Decide.
+
+* **Implementar un cliente de escritorio de móvil** 
+
+Trás los baches encontrados durante el desarrollo de las tres principales funcionalidades, el equipo acordó centrarse en estas, otorgándoles un nivel de acabado acorde a las exigencias planteadas al comienzo del desarrollo. Se estipuló que la carga de trabajo fue lo suficientemente grande para la cantidad de miembros del equipo y su involucración. 
+
+Además de las funcionalidades, el equipo ha realizado pruebas para todas las funcionalidades de los aspectos que los diferentes miembros han considerado de mayor importancia en sus respectivos trabajos, incluyendo pruebas automáticas, de modelo y unitarias.
+
+El equipo ha desplegado a su vez el sistema en Heroku y a través de contenedores gracias a la herramienta que ofrece docker.
+
 ### Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC| Test | Issues | Incremento |
 | ------------- | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| Martínez Cabo, Antonio  | x  | x  | x  | x  | x  | x  |
-| Peñuela Ruíz, Jose  | x  | x  | x  | x  | x  | x  |
-| Perea Olías, Marta  | x  | x  | x  | x  | x  | x  |
-| Recio Real, Manuel | x  | x  | x  | x  | x  | x  |
-| Rodríguez Llamas, Alonso  | x  | x  | x  | x  | x  | x  |
-| Toro Cuevas, David | x  | x  | x  | x  | x  | x  |
-| **TOTAL** | x  | x  | x  | x  | x  | x  |
+| Martínez Cabo, Antonio  | x  | x  | x  | x  | x  | Desarrollo de la funcionalidad  votación de tipo sí/no  |
+| Peñuela Ruíz, Jose  | x  | x  | x  | x  | x  | Desarrollo de la funcionalidad  votación de tipo sí/no  |
+| Perea Olías, Marta  | x  | x  | x  | x  | x  | Desarrollo de la funcionalidad votación “multiquestion” |
+| Recio Real, Manuel | x  | x  | x  | x  | x  | Desarrollo de la funcionalidad votación “multiquestion”  |
+| Rodríguez Llamas, Alonso  | x  | x  | x  | x  | x  | Desarrollo de la funcionalidad votación de tipo preferencia  |
+| Toro Cuevas, David | x  | x  | x  | x  | x  | Desarrollo de la funcionalidad votación de tipo preferencia  |
+| **TOTAL** | x  | x  | x  | x  | x  |   |
+
+* Horas: Tiempo invertido por los miembros del equipo en el desarrollo del proyecto.
+* Commits: hace referencia a las actualizaciones del código que hace un miembro del equipo desde su dispositivo local al repositorio compartido.
+* LoC: se refiere a la cantidad de líneas que el equipo de desarrollo ha desarrollado a lo largo del desarrollo. El número es aproximado al número real, pero debemos tener en cuenta que muchas de estas líneas se sobreescriben y se eliminan a lo largo de un proyecto.
+* Tests: conjunto de pruebas destinadas a probar diferentes partes del proyecto, con el fin de garantizar un funcionamiento correcto de las distintas partes desarrolladas.
+* Issues: incidencias encontradas durante el desarrollo del proyecto, que se analizan y se gestionan por los miembros del equipo  encargados para ello según el tipo de incidencia.
 
 ### Integración con otros equipos
 Se trata de un proyecto de un solo equipo, no hay integración con otros grupos.
