@@ -66,6 +66,8 @@ El equipo ha desplegado a su vez el sistema en Heroku y a través de contenedore
 * Tests: conjunto de pruebas destinadas a probar diferentes partes del proyecto, con el fin de garantizar un funcionamiento correcto de las distintas partes desarrolladas.
 * Issues: incidencias encontradas durante el desarrollo del proyecto, que se analizan y se gestionan por los miembros del equipo  encargados para ello según el tipo de incidencia.
 
+Cabe destacar que los commits y líneas de código no son representativos de la implicación de cada integrante en el proyecto. Esto se debe a que hemos desarrollado mayormente en parejas, implicando al otro en el proceso y por ello las líneas están desequilibradas y a que en el desarrollo han surgido también problemas que requerían ayuda de otros miembros del grupo aunque al final solo acabara commiteando una persona. Por esto recomendamos ver las issues, para tener una mejor idea del aporte de los integrantes.
+
 ### Integración con otros equipos
 Se trata de un proyecto de un solo equipo, no hay integración con otros grupos.
 
