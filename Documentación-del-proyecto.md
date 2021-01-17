@@ -510,7 +510,7 @@ Para el despliegue en **Docker**, lo primero a hacer es crear una imagen actuali
 
     #CMD ["gunicorn", "-w 5", "decide.wsgi", "--timeout=500", "-b 0.0.0.0:5000"]
 
-En este fichero se ha cambiado la version de alpine para /***TODO***/ y el repositorio del grupo, que es el que debemos utilizar para descargar nuestro código. La nueva imagen se crea con el comando: 
+En este fichero se ha cambiado la version de alpine ya que en el fichero original, se apuntaba a la última versión de postgres, pero realmente necesitamos la última versión del 2018, ya que es cuando se realizó la aplicación decide que usamos de base. Además también hemos modificado el repositorio del grupo, que es el que debemos utilizar para descargar nuestro código. La nueva imagen se crea con el comando: 
 
      docker build -t guadalhorce:v1 .
 
