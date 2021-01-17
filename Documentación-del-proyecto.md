@@ -459,7 +459,7 @@ En cuanto a los *indicadores de calidad de los builds*, comprobaremos que:
 
 * No haya duplicaciones de código
 * No haya variables ni métodos que no se usan
-* La cobertura de los tests sea igual o mayor al x%
+* La cobertura de los tests sea igual o mayor al 80%
 * Que el código esté limpio
 * sLoC
 
