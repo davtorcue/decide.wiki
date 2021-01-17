@@ -70,7 +70,7 @@ El equipo ha desplegado a su vez el sistema en Heroku y a través de contenedore
 Se trata de un proyecto de un solo equipo, no hay integración con otros grupos.
 
 ## Descripción del sistema
-Decide es una aplicación de votación desarrollada por wadobo y adaptada por los profesores de la ETSII. Este proyecto implementa una plataforma de voto electrónico seguro. Nuestro grupo pretende ampliar las opciones de creación de votaciones con los cambios que se describen más abajo en este mismo apartado. El proyecto se divide en subsistemas desacoplados entre ellos. Esto ha sido de gran ayuda a la hora de realizar los cambios pertinentes de código para añadir las nuevas funcionalidades, puesto que solo necesitábamos modificar algunas funcionalidades y la división entre subsistemas ha permitido que solo tuviéramos que tocar el código necesario. A continuación se mostrará una lista de todos los subsistemas que se encuentran en decide con una breve descripción de los mismos, y se marcarán en negrita aquellos que hayamos modificado:
+Decide es una aplicación de votación desarrollada por wadobo y adaptada por los profesores de la ETSII. Este proyecto implementa una plataforma de voto electrónico seguro. Nuestro grupo pretende ampliar las opciones de creación de votaciones con los cambios que se describen más abajo en este mismo apartado. El proyecto se divide en subsistemas desacoplados entre ellos, lo que ha sido de gran ayuda a la hora de realizar los cambios pertinentes de código para añadir las nuevas funcionalidades, puesto que solo necesitábamos modificar algunas funcionalidades y la división entre subsistemas ha permitido que solo tuviéramos que tocar el código justo y necesario. A continuación se mostrará una lista de todos los subsistemas que se encuentran en decide con una breve descripción de los mismos, y se marcarán en negrita aquellos que hayamos modificado:
 - Autenticación: subsistema de autenticación de votantes.
 - Censo: subsistema que gestiona las personas que pueden votar en una votación.
 - **Votaciones**: subsistema que gestiona las propias votaciones. Están compuestas por **preguntas*** entre otros elementos.
@@ -80,8 +80,9 @@ Decide es una aplicación de votación desarrollada por wadobo y adaptada por lo
 - Post-procesado: subsistema encargado de traducir la lista de números que queda tras el recuento a un resultado coherente con el tipo de votación.
 - Visualización de resultados: subsistema encargado de mostrar los datos resultantes del post-procesado de una manera gráfica.
 
-*A pesar de no ser un subsistema lo consideramos importante puesto que se toca en los cambios presentados por el equipo y por ello está marcado en negrita.
+*A pesar de no ser un subsistema lo consideramos importante puesto que forma parte de los cambios presentados por el equipo y por ello está marcado en negrita.
 
+Los cambios desarrollados por el equipo tocan principalmente el subsistema de votaciones y cabina y tratan de aumentar las posibilidades de creación de votaciones mediante distintas opciones de personalización de las preguntas o las propias votaciones (explicadas en detalle más abajo). Se han logrado implementar tres de las cuatro que se plantearon al principio del proyecto y esto se debe a que subestimamos la dificultad de entender el framework entre otros asuntos, lo que nos llevó a calcular mal cuánto nos daría tiempo a hacer. También se ha seguido la metodología planteada en este documento para seguir un mismo formato en los commits, realizar integraciones de código entre los subgrupos (compuestos por David-Alonso, Marta-Manuel, y Jose-Antonio) a intervalos constantes para de esta manera desarrollar cada funcionalidad extra manteniendo el proyecto en un estado funcional y de la manera menos aislada posible. En un principio esto costó debido a la manera de trabajar a la que estaba acostumbrada el grupo (acostumbrados normalmente a desarrollar por separado y una vez todo queda acabado integrarlo con las funcionalidades de el resto de compañeros), pero con un pequeño esfuerzo extra y a un equipo dispuesto a aprender de los errores se ha logrado una buena coordinación y esto ha ahorrado tiempo y esfuerzo innecesario puesto que ha evitado muchos problemas. 
 
 Los principales cambios que se plantean para el proyecto son:
 - Añadir una interfaz de Sí/No
@@ -90,7 +91,7 @@ Los principales cambios que se plantean para el proyecto son:
 - Implementar un cliente para móvil
 
 ### Añadir una interfaz de Sí/No.
-Para llevar a cabo esta funcionalidad planteamos añadir una opción en las preguntas para hacerlas de este tipo. Lo que implica hacer una pregunta de este tipo es la imposibilidad de añadir ninguna opción a la pregunta (puesto que consideramos que añadir más opciones a una pregunta de sí o no es algo con poco sentido), y que al guardar la pregunta se añadirán automáticamente dos opciones, una de sí y una de no.
+Para llevar a cabo esta funcionalidad planteamos añadir una opción en las preguntas para hacerlas de este tipo. Lo que implica hacer una pregunta de este tipo es la imposibilidad de añadir ninguna opción a la pregunta (puesto que consideramos que añadir más opciones a una pregunta de sí o no es algo con poco sentido), y que al guardar la pregunta se añadirán automáticamente dos opciones, una de sí y una de no. Una pregunta de este tipo se comportará de igual manera que una pregunta normal para añadirla a una votación y borrarla pero a la hora de modificarla, solo permitirá que se le hagan cambios en la descripción mientras la casilla de pregunta de si o no siga marcada.
 Subsistemas afectados: Votaciones.
 
 ### Añadir una interfaz de varias preguntas en una misma votación
