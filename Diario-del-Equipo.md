@@ -166,7 +166,7 @@ Reunidos en Sevilla, el día 3 de enero de 2021, a las 13:00 horas:
 Los encargados de realizar las funcionalidades de multiquestion y preferences se reúnen para valorar una posible implementación que logre enviar varios tipos de preguntas, incluyendo
 
    * Conflicto: Nueva forma de envío de votos. 
-        * Acuerdo 2020/21-10-01: Realizar el envío de un array que incluya el conjunto de las opciones a las diferentes preguntas, y un array dentro del anterior con el orden de respuestas de las opciones en el caso de las preferencias. 
+        * Acuerdo 2020/21-11-01: Realizar el envío de un array que incluya el conjunto de las opciones a las diferentes preguntas, y un array dentro del anterior con el orden de respuestas de las opciones en el caso de las preferencias. 
 
    * Conflicto: Enviar los nuevos votos a Decide. 
-        * Acuerdo 2020/21-10-02: Centrarse en la implementación de la nueva forma de envíar datos y buscar posteriormente la forma de que la aplicación de Decide los procese. 
+        * Acuerdo 2020/21-11-02: Centrarse en la implementación de la nueva forma de envíar datos y buscar posteriormente la forma de que la aplicación de Decide los procese. 
