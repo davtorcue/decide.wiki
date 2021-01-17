@@ -107,6 +107,21 @@ La pareja que implementa la funcionalidad de yes/no se reúne para coordinarse. 
         * Acuerdo 2020/21-10-01: Realizar ambas siempre y cuando no se comprometa el desarrollo de la funcionalidad que tienen asignada.
 
  ### ACTA 2020/21-06
+* **Asistentes**: Marta Perea Olías, Alonso Rodríguez Llamas, David Toro Cuevas
+
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 7 de enero de 2021, a las 13:00 horas: 
+
+Los encargados de realizar las funcionalidades de multiquestion y preferences se reúnen para valorar una posible implementación que logre enviar varios tipos de preguntas, incluyendo los tipos de preferencia. Se piensa en una posible implementación que envíe arrays en lugar de votaciones únicas. Supone un reto porque la aplicación no esta diseñada para esto, pero es la opción más viable y ambas partes acuerdan implementar esta estructura.
+
+   * Conflicto: Nueva forma de envío de votos. 
+        * Acuerdo 2020/21-11-01: Realizar el envío de un array que incluya el conjunto de las opciones a las diferentes preguntas, y un array dentro del anterior con el orden de respuestas de las opciones en el caso de las preferencias. 
+
+   * Conflicto: Enviar los nuevos votos a Decide. 
+        * Acuerdo 2020/21-11-02: Centrarse en la implementación de la nueva forma de enviar datos y buscar posteriormente la forma de que la aplicación de Decide los procese. 
+
+ ### ACTA 2020/21-07
 * **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas, David Benavides Cuevas
 
 * **Descripción de la reunión**:
@@ -121,30 +136,15 @@ Seguimiento del proyecto por parte de uno de los coordinadores, David Benavides,
   * Conflicto: Gestionar las issues en el repositorio del equipo.
         * Acuerdo 2020/21-13-02: Crear incidencias en el tablero que facilita GitHub, siguiendo la estructura establecida en la documentación del equipo.
 
- ### ACTA 2020/21-07
-* **Asistentes**: Marta Perea Olías, Alonso Rodríguez Llamas, David Toro Cuevas
-
-* **Descripción de la reunión**:
-
-Reunidos en Sevilla, el día 8 de enero de 2021, a las 13:00 horas: 
-
-Los encargados de realizar las funcionalidades de multiquestion y preferences se reúnen para valorar una posible implementación que logre enviar varios tipos de preguntas, incluyendo los tipos de preferencia. Se piensa en una posible implementación que envíe arrays en lugar de votaciones únicas. Supone un reto porque la aplicación no esta diseñada para esto, pero es la opción más viable y ambas partes acuerdan implementar esta estructura.
-
-   * Conflicto: Nueva forma de envío de votos. 
-        * Acuerdo 2020/21-11-01: Realizar el envío de un array que incluya el conjunto de las opciones a las diferentes preguntas, y un array dentro del anterior con el orden de respuestas de las opciones en el caso de las preferencias. 
-
-   * Conflicto: Enviar los nuevos votos a Decide. 
-        * Acuerdo 2020/21-11-02: Centrarse en la implementación de la nueva forma de enviar datos y buscar posteriormente la forma de que la aplicación de Decide los procese. 
-
  ### ACTA 2020/21-08
 * **Asistentes**: Alonso Rodríguez Llamas, David Toro Cuevas
 
 * **Descripción de la reunión**:
 
-Reunidos en Sevilla, el día 8 de enero de 2021, a las 13:00 horas: 
+Reunidos en Sevilla, el día 8 de enero de 2021, a las 17:30 horas: 
 
 Los encargados de realizar las funcionalidades de preferences se reunió para comentar los avances desde la reunión anterior con el nuevo planteamiento del problema.
-El equipo avanza favorablemente gracias al nuevo planteamiento, y espera obtener resultados funcionales en los próximos días. Ambos miembros han avanzado en en su documentación.
+El equipo avanza favorablemente gracias al nuevo planteamiento, y espera obtener resultados funcionales en los próximos días. Ambos miembros han avanzado en su documentación.
 
  ### ACTA 2020/21-09
 * **Asistentes**: Marta Perea Olías, Manuel Recio Real
