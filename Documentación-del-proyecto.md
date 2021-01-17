@@ -600,6 +600,40 @@ En el que se añadió la orden para ejecutar las migraciones del sistema, ademá
 
 Para el despliegue en **Heroku** /***TO DO***/
 
+### Proceso definido para las entregas
+
+En nuestro caso solo existe una entrega, cuyo plazo es hasta el día 18 de Enero de 2021 a las 10:00 AM. Esta entrega corresponde al plazo de la Milestone 3 y está conformada por toda la documentación y el código del proyecto que tenemos en gitHub https://github.com/davtorcue/decide , el despliegue de la aplicación con heroku y, por último, la entrega en la plataforma de Enseñanza virtual de un formulario propuesto por el profesorado
+
+### Política de nombrado e identificación de los entregables
+
+Para lanzar la aplicación de Decide en Heroku, en primer lugar, se clona el repositorio de trabajo del equipo a una carpeta en local con un nombre adecuado. Esto se haría desde el terminal con la siguiente línea:
+git clone https://github.com/davtorcue/decide.git guadalhorceHeroku
+A continuación, entramos en la carpeta que hemos creado, modificamos los archivos requirements.txt y settings.py y añadimos a la raíz de la carpeta el archivo Procfile. Las modificaciones específicas son:
+Añadir el archivo Procfile con
+% prepara el repositorio para su despliegue. 
+release: sh -c 'cd decide && python manage.py migrate'
+% especifica el comando para lanzar Decide
+web: sh -c 'cd decide && gunicorn decide.wsgi --log-file -'
+Añadir a settings.py situado en decide/decide:
+BASEURL = 'https://TU URL'
+...
+APIS = {}
+...
+import django_heroku
+django_heroku.settings(locals())
+Y añadir al final del requirements.txt:
+django-heroku
+gunicorn
+Una vez listos los archivos, creamos una aplicación en Heroku desde el terminal con el comando:
+heroku create "guadalhorce-heroku"
+(Si no estamos logueados, deberemos dar nuestros credenciales)
+Podemos entonces hacer un push a heroku con nuestros cambios , y pushearemos a heroku a través de:
+git push heroku master
+Nuestra aplicación ya está lanzada, únicamente crearemos un super usuario que pueda acceder como admin a la aplicación escribiendo en la terminal:
+heroku run  -a YOUR APP NAME "sh -c 'cd decide && python manage.py createsuperuser'"`
+Con esto concluimos el despliegue en heroku, y podemos acceder a la aplicación desde la url que nos proporciona heroku, en nuestro caso: 
+https://guadalhorce-heroku.herokuapp.com/admin/
+
 ## Ejercicio de propuesta de cambio
 
 ## Conclusiones y trabajo futuro
