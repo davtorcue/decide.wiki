@@ -15,11 +15,11 @@
 
 ## Resumen de total de reuniones empleadas en el equipo
 
-* Total de reuniones: TR
+* Total de reuniones: 21
 * Total de reuniones presenciales: No han sido posibles debido a la actual situación.
-* Total de reuniones virtuales: TRV
+* Total de reuniones virtuales: 21
 * Total de tiempo empleado en reuniones presenciales: No procede.
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de tiempo empleado en reuniones virtuales: Aproximadamente x horas.
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ### ACTA 2020/21-01
@@ -279,11 +279,11 @@ Reunidos en Sevilla, el día 16 de enero de 2021, a las 13:00 horas:
 Marta ha conseguido hacer el despliegue en docker para la aplicación. Todos los tests han logrado realizarse con éxito pero travis parece seguir estando en conflicto con Selenium. Además, la aplicación de Heroku, a pesar de intentar las recomendaciones planteadas por el profesor de práctica de la asignatura, sigue sin lanzarse correctamente, poniendo en riesgo el desarrollo del proyecto. 
 Se acuerda acabar con el problema que genera travis, preparar la temática del vídeo de 10 min. e intentar el despliegue en Heroku.
 
-    * Conflicto: Problema con travis. 
-        * Acuerdo 2020/21-20-01: Varios miembros del equipo serán asignados a resolver esta única tarea, pues se considera que tiene la suficiente importancia y que entre varios puede llegar a resolverse.
+  * Conflicto: Problema con travis. 
+      * Acuerdo 2020/21-20-01: Varios miembros del equipo serán asignados a resolver esta única tarea, pues se considera que tiene la suficiente importancia y que entre varios puede llegar a resolverse.
 
-    * Conflicto: Problema con Heroku. 
-        * Acuerdo 2020/21-20-02: Se seguirá trabajando en esta funcionalidad, se escribirá un último correo al profesor de prácticas en caso de que este pueda ayudar en la resolución del problema, y en caso de no poder realizarse, se realizará un merge del proyecto completo sin errores a master y volverá a intentarse desde esta rama.
+  * Conflicto: Problema con Heroku. 
+      * Acuerdo 2020/21-20-02: Se seguirá trabajando en esta funcionalidad, se escribirá un último correo al profesor de prácticas en caso de que este pueda ayudar en la resolución del problema, y en caso de no poder realizarse, se realizará un merge del proyecto completo sin errores a master y volverá a intentarse desde esta rama.
 
  ### ACTA 2020/21-20
 * **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
