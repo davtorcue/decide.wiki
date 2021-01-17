@@ -469,7 +469,7 @@ Para realizar todas estas comprobaciones usaremos la herramienta Codacy. Esta he
 * Tanto las variables como los métodos que no se usan, lo que aprovecharemos para eliminarlos y así conseguir eliminar más líneas de código innecesarias y seguir disminuyendo la entropía en nuestro sistema.
 * La cobertura de nuestros tests. Es importante que nuestros tests cubran la mayor parte del código posible, sobre todo en cuanto nuestros cambios de incrementos funcionales para así poder asegurar que se cumplen los requisitos funcionales, así como la estabilidad del código.
 * La limpieza del código que vendrá dada por la cantidad de espacios en blanco que podemos encontrarnos, además de comentarios y cómo están hechos dichos comentarios, como por ejemplo, si están en una misma linea.
-* Método sLoC ------→ TODO
+* El método sLoC, el cuál nos brindará información sobre la relación que existe entre las lineas de código fuente y los métodos, de forma que podemos medir el tamaño de cada clase. El sLoC deberá tener un valor aproximadamente igual o menor a 10 para así mostrar unas clases que no sean excesivamente complicadas.
 
 Mediante estos indicadores, el equipo considera que se puede brindar un código de calidad.
 
