@@ -15,11 +15,11 @@
 
 ## Resumen de total de reuniones empleadas en el equipo
 
-* Total de reuniones: 21
+* Total de reuniones: 16
 * Total de reuniones presenciales: No han sido posibles debido a la actual situación.
-* Total de reuniones virtuales: 21
+* Total de reuniones virtuales: 16
 * Total de tiempo empleado en reuniones presenciales: No procede.
-* Total de tiempo empleado en reuniones virtuales: Aproximadamente x horas.
+* Total de tiempo empleado en reuniones virtuales: Con una duración media de entre 20 y 25 min. por reunión, se estima un total de 6 horas y media.
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ### ACTA 2020/21-01
