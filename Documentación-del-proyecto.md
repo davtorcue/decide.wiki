@@ -405,23 +405,48 @@ Para la integración de Travis con GitHub, necesitamos que nuestro proyecto cont
     addons:
       postgresql: "9.4"
     before_script:
+      - echo $PATH
       - psql -U postgres -c "create user decide password 'decide'"
       - psql -U postgres -c "create database test_decide owner decide"
       - psql -U postgres -c "ALTER USER decide CREATEDB"
+      - sudo apt-get update
+      - wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+      - sudo dpkg -i google-chrome*.deb
+      - sudo wget http://chromedriver.storage.googleapis.com/87.0.4280.87/chromedriver_linux64.zip
+      - sudo unzip chromedriver_linux64.zip -d /home/travis/virtualenv/python3.6.7/bin/
+      - bash -c "export CHROME_BIN=/home/travis/virtualenv/python3.6.7/bin/chromedriver"
     language: python
     python:
       - "3.6"
     install:
       - pip install -r requirements.txt
       - pip install codacy-coverage
+      - pip install selenium
+      - pip install webdriver-manager
     script:
       - cd decide
       - coverage run --branch --source=. ./manage.py test --keepdb --with-xunit
       - coverage xml
       - python-codacy-coverage -r coverage.xml
 
-Entre las fases, destacamos la fase del lenguaje, en la que debemos especificar a travis el lenguaje en el que está desarrollado nuestra aplicación y la versión, en nuestro caso Python 3.6. Además, también se especifican los servicios de los que se va a hacer uso, como el servicio postgres en el cuál tenemos alojada nuestra base de datos.
-Este archivo .yaml se tendrá que ir modificando a medida que se vayan implementando más herramientas como por ejemplo, para el despliegue de la aplicación.
+Para generar este fichero, nos hemos basado en el fichero de la asginatura, al que le hemos tenido que añadir algunos parámetros para la integración de travis con Selenium. Estos parámetros son:
+
+    before_script:
+      - echo $PATH
+      - sudo apt-get update
+      - wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+      - sudo dpkg -i google-chrome*.deb
+      - sudo wget http://chromedriver.storage.googleapis.com/87.0.4280.87/chromedriver_linux64.zip
+      - sudo unzip chromedriver_linux64.zip -d /home/travis/virtualenv/python3.6.7/bin/
+      - bash -c "export CHROME_BIN=/home/travis/virtualenv/python3.6.7/bin/chromedriver"
+
+    install:
+      - pip install selenium
+      - pip install webdriver-manager
+
+Con esto, lo que hacemos es montar chromium y el driver para chromium en el entorno virtual que se levanta para los buils, además de instalar selenium.
+
+Estas pruebas de selenium se lanzarán automáticamente una vez pasadas las pruebas unitarias.
 
 Por otro lado, mientras que Travis corre las pruebas, **Codacy** controlará que nuestro nuevo código esté limpio y nos notificará posibles incidencias que se pueden dar.
 Para integrar esta herramienta con travis, es necesario obtener en Codacy una Project API del repositorio, y en travis, editar las propiedades del build y añadir la variable de entorno como “CODACY_PROJECT_TOKEN”
