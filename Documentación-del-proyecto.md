@@ -645,9 +645,11 @@ En nuestro caso solo existe una entrega, cuyo plazo es hasta el día 18 de Enero
 
 ### Política de nombrado e identificación de los entregables
 
-Para la entrega de nuestro código realizaremos una release de la rama master a la que llamaremos: "decide-guadalhorce", si es necesario crear una versión nueva en un futuro usaremos el siguiente método de etiquetado:
+Para la entrega de nuestro código realizaremos una release de la rama master a la que llamaremos: "decide-single-guadalhorce-cabina", si es necesario crear una versión nueva en un futuro usaremos el siguiente método de etiquetado:
 - Se creará una nueva versión (ej: v2.0, v3.0, etc) en el caso de se añada más funcionalidades.
 - Se creará una versión intermedia (ej: v1.1, v1.2) en el caso de solo arreglar algún bug que se encuentre o de añadir algún cambio menor respecto a las antiguas funcionalidades.
+
+En cuanto a la entrega de código, en un principio el código se entregará en github pero si es necesario enviar el código por una plataforma como Enseñanza Virtual se hará un archivo zip con el nombre del milestone al que se ve a entregar y el nombre de la release. Ej: M3-decide-single-guadalhorce-cabina.
 
 ## Ejercicio de propuesta de cambio
 
