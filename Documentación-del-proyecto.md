@@ -561,3 +561,6 @@ Para el despliegue en **Heroku** /***TO DO***/
 
 ## Conclusiones y trabajo futuro
 
+Durante la evolución del proyecto, el equipo ha comprendido la importancia que tiene conocer en profundidad las tecnologías empleadas en el desarrollo, pues son estas las herramientas con las que trabajarán los miembros del equipo y su habilidad con ellas. También ha aprendido que la que la coordinación con el resto de miembros del equipo es de vital importancia para evitar posibles problemas y malentendidos, o al menos minimizar su impacto al encontrarse en una fase temprana del desarrollo. 
+
+Como posible trabajo a futuro, el equipo ha implementado nuevas formas de crear votos y preguntas. La interfaz de cabina está bien desarrollada al igual que el envío de los votos, pero el sistema aún no es capaz de procesar la nueva forma de enviar estos votos a través de los arrays. Creemos que sería interesante implementar por completo estas nuevas funcionalidades, ya que ofrecería nuevas posibilidades para Decide y expandiría el abanico de usuarios que estarían interesados en usar esta aplicación.
