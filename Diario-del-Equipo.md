@@ -169,4 +169,44 @@ Los encargados de realizar las funcionalidades de multiquestion y preferences se
         * Acuerdo 2020/21-11-01: Realizar el envío de un array que incluya el conjunto de las opciones a las diferentes preguntas, y un array dentro del anterior con el orden de respuestas de las opciones en el caso de las preferencias. 
 
    * Conflicto: Enviar los nuevos votos a Decide. 
-        * Acuerdo 2020/21-11-02: Centrarse en la implementación de la nueva forma de envíar datos y buscar posteriormente la forma de que la aplicación de Decide los procese. 
+        * Acuerdo 2020/21-11-02: Centrarse en la implementación de la nueva forma de enviar datos y buscar posteriormente la forma de que la aplicación de Decide los procese. 
+
+ ### ACTA 2020/21-12
+* **Asistentes**: Alonso Rodríguez Llamas, David Toro Cuevas
+
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 8 de enero de 2021, a las 13:00 horas: 
+Los encargados de realizar las funcionalidades de preferences se reunió para comentar los avances desde la reunión anterior con el nuevo planteamiento del problema.
+El equipo avanza favorablemente gracias al nuevo planteamiento, y espera obtener resultados probables en los próximos días. Ambos miembros han avanzado en en su documentación.
+
+ ### ACTA 2020/21-12
+* **Asistentes**: Marta Perea Olías, Manuel Recio Real
+
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 11 de enero de 2021, a las 11:20 horas: 
+La funcionalidad esta completamente implementada y el grupo puede continuar haciendo pruebas. Las tareas de postprocesado siguen sin poder resolverse y se plantea comentar con el grupo abandonar definitivamente la idea de implementar también el postprocesado.
+
+ ### ACTA 2020/21-13
+* **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
+
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 11 de enero de 2021, a las 17:30 horas: 
+Se acuerda una reunión para comentar como va el proceso de postprocesado con la nueva estructura de envío de votos por arrays. Todos los grupos están de acuerdo en que les está consumiendo muchos recursos y que deberían emplearlos en otros aspectos de las funcionalidades más enfocado a la cabina.
+Se acepta no implementar el postprocesado y continuar con los tests de las diferentes funcionalidades.
+
+ ### ACTA 2020/21-14
+* **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
+
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 12 de enero de 2021, a las 18:00 horas: 
+Alonso ha encontrado problemas a la hora de desplegar la aplicación con Heroku. Tras estar varios días intentado encontrar solución a su problema, reúne a los miembros del equipo para comentarles la situación y ver cuales son las opciones para resolver este conflicto.
+
+   * Conflicto: Problema con Heroku y su resolución dentro del equipo. 
+        * Acuerdo 2020/21-14-01: Los miembros del equipo deciden estudiar el problema por su cuenta y aportar la solución en el caso de conseguirlo. 
+
+   * Conflicto: Problema con Heroku sin solucionarse. 
+        * Acuerdo 2020/21-14-02: En el caso de que ninguno de los miembros pueda obtener una solución al problema, se acudirá al tutor del proyecto para solicitar consejo en este aspecto con el fin de no retrasar el desarrollo del proyecto general. 
