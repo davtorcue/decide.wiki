@@ -488,6 +488,14 @@ Mediante estos indicadores, el equipo considera que se puede brindar un código 
 
 Gestión de liberaciones???? /***TO DO***/
 
+### Proceso de liberaciones
+
+La liberación del proyecto se realizará cuando todos los módulos que se decidieron implementar estén implementados en la rama master del proyecto, es decir, esto será cuando se haya comprobado que todo lo desarrollado en develop-guadalhorce funciona correctamente. Para desplegar la aplicación usaremos Heroku como herramienta de despliegue.
+
+Vamos a tener una licencia copyleft, es decir, GPL-Like. La elección de esta licencia es simple, en primer lugar, este proyecto es un trabajo para la asignatura Evolución y gestión de la configuración y por tanto, tiene fines educativos, por esto mismo es importante que nuestros compañeros y personas con cierto interés en django puedan mirar el proyecto y fijarse en cómo se realizarían algunas de estas actividades, no como manera de "copiarse" si no como manera de aprender o prepararse para posibles actividades o incluso para el examen. En nuestro caso son cambios no demasiado complicados pero que pueden servir para aprender un poco como funciona el framework. En último lugar, nuestro grupo concuerda más con la filosofía de las licencias copyleft y aún más viendo que estamos trabajando con decide, que de por sí es código libre.
+
+### Proceso de despliegue
+
 El despliegue de nuestra aplicación se realizará de tres formas distintas:
 
 * En local, con un entorno virtual para los requerimientos necesarios para la ejecución y para conseguir implementar los cambios que se iban realizando en el proyecto (Esto se puede ver con más detalle en entorno de desarrollo).
