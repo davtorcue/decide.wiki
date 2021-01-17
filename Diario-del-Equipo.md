@@ -120,3 +120,53 @@ Reunión de la pareja para seguimiento de las tareas y coordinación entre miemb
 
    * Conflicto: No encontrar una solución al problema planteado. 
         * Acuerdo 2020/21-07-01: Acordar una reunión con el resto de miembros para encontrar una solución al problema planteado.
+
+ ### ACTA 2020/21-08
+* **Asistentes**: 
+
+Marta Perea Olías, Antonio Martínez Cabo, Jose Peñuela Ruíz, Alonso Rodríguez Llamas, David Toro Cuevas
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 16 de diciembre de 2020, a las 12:15 horas: 
+Marta ha organizado una reunión para plantear una posible solución a su tarea. Marta comenta que su desarrollo posiblemente modificará el desarrollo del resto de funcionalidades. El resto del equipo no pone inconvenientes y acuerdan seguir esta funcionalidad y la integración con el resto de cerca.
+
+   * Conflicto: Crear posibles conflictos con la integración de la funcionalidad de multiquestion con el resto de implementaciones. 
+        * Acuerdo 2020/21-08-01: Realizar un seguimiento completo de la funcionalidad y su impacto en el resto, para minimizar su posible impacto.
+
+ ### ACTA 2020/21-09
+* **Asistentes**: 
+
+Marta Perea Olías, Antonio Martínez Cabo, Jose Peñuela Ruíz, Alonso Rodríguez Llamas, David Toro Cuevas
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 22 de diciembre de 2020, a las 12:00 horas: 
+Reunión de seguimiento de todos los grupos. La funcionalidad de yes/no avanza a buen ritmo, pero las otras dos están encontrándose con una mayor dificultad de la esperada. Se propone no implementar la última funcionalidad del cliente móvil y centrarse únicamente en las tres primeras.
+
+   * Conflicto: No desarrollar las tres funcionalidades en el tiempo acordado. 
+        * Acuerdo 2020/21-09-01: Dar prioridad a las tres funcionalidades asignadas, dejando la última para el caso en el que se avance a un mayor ritmo.
+
+ ### ACTA 2020/21-10
+* **Asistentes**: 
+
+Antonio Martínez Cabo, Jose Peñuela Ruíz
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 26 de diciembre de 2020, a las 20:00 horas: 
+La pareja que implementa la funcionalidad de yes/no se reúne para acordar finalizar la misma. El equipo decide dividir las tareas restantes en documentación y ayudar a los otros miembros con el desarrollo de sus funcionalidades.
+
+   * Conflicto: Decidir si avanzar con el resto de procesos una vez finalizada su funcionalidad o ayudar al resto en la tareas mas complejas. 
+        * Acuerdo 2020/21-10-01: Realizar ambas siempre y cuando no se comprometa el desarrollo de la funcionalidad que tienen asignada.
+
+ ### ACTA 2020/21-11
+* **Asistentes**: Marta Perea Olías, Alonso Rodríguez Llamas, David Toro Cuevas
+
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 3 de enero de 2021, a las 13:00 horas: 
+Los encargados de realizar las funcionalidades de multiquestion y preferences se reúnen para valorar una posible implementación que logre enviar varios tipos de preguntas, incluyendo
+
+   * Conflicto: Nueva forma de envío de votos. 
+        * Acuerdo 2020/21-10-01: Realizar el envío de un array que incluya el conjunto de las opciones a las diferentes preguntas, y un array dentro del anterior con el orden de respuestas de las opciones en el caso de las preferencias. 
+
+   * Conflicto: Enviar los nuevos votos a Decide. 
+        * Acuerdo 2020/21-10-02: Centrarse en la implementación de la nueva forma de envíar datos y buscar posteriormente la forma de que la aplicación de Decide los procese. 
