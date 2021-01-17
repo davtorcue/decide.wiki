@@ -80,7 +80,7 @@ Reunión de reparto de tareas. Se presentaron un total de cuatro tareas asociada
     * Conflicto: Reparto de las tareas de forma justa y equitativa. 
          * Acuerdo 2020/21-03-01: Emplear técnicas de azar para el reparto de tareas. Justificada por la experiencia equitativa de los miembros. 
 
- ### ACTA 2020/21-06
+ ### ACTA 2020/21-04
 * **Asistentes**: 
 
 Marta Perea Olías, Antonio Martínez Cabo, Jose Peñuela Ruíz, Alonso Rodríguez Llamas, David Toro Cuevas
@@ -93,7 +93,7 @@ Marta ha organizado una reunión para plantear una posible solución a su tarea.
    * Conflicto: Crear posibles conflictos con la integración de la funcionalidad de multiquestion con el resto de implementaciones. 
         * Acuerdo 2020/21-08-01: Realizar un seguimiento completo de la funcionalidad y su impacto en el resto, para minimizar su posible impacto.
 
- ### ACTA 2020/21-10
+ ### ACTA 2020/21-05
 * **Asistentes**: 
 
 Antonio Martínez Cabo, Jose Peñuela Ruíz
@@ -106,7 +106,7 @@ La pareja que implementa la funcionalidad de yes/no se reúne para coordinarse. 
    * Conflicto: Decidir si avanzar con su funcionalidad o ayudar al resto en la tareas mas complejas. 
         * Acuerdo 2020/21-10-01: Realizar ambas siempre y cuando no se comprometa el desarrollo de la funcionalidad que tienen asignada.
 
- ### ACTA 2020/21-12
+ ### ACTA 2020/21-06
 * **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas, David Benavides Cuevas
 
 * **Descripción de la reunión**:
@@ -121,7 +121,7 @@ Seguimiento del proyecto por parte de uno de los coordinadores, David Benavides,
   * Conflicto: Gestionar las issues en el repositorio del equipo.
         * Acuerdo 2020/21-13-02: Crear incidencias en el tablero que facilita GitHub, siguiendo la estructura establecida en la documentación del equipo.
 
- ### ACTA 2020/21-11
+ ### ACTA 2020/21-07
 * **Asistentes**: Marta Perea Olías, Alonso Rodríguez Llamas, David Toro Cuevas
 
 * **Descripción de la reunión**:
@@ -136,7 +136,7 @@ Los encargados de realizar las funcionalidades de multiquestion y preferences se
    * Conflicto: Enviar los nuevos votos a Decide. 
         * Acuerdo 2020/21-11-02: Centrarse en la implementación de la nueva forma de enviar datos y buscar posteriormente la forma de que la aplicación de Decide los procese. 
 
- ### ACTA 2020/21-13
+ ### ACTA 2020/21-08
 * **Asistentes**: Alonso Rodríguez Llamas, David Toro Cuevas
 
 * **Descripción de la reunión**:
@@ -146,7 +146,7 @@ Reunidos en Sevilla, el día 8 de enero de 2021, a las 13:00 horas:
 Los encargados de realizar las funcionalidades de preferences se reunió para comentar los avances desde la reunión anterior con el nuevo planteamiento del problema.
 El equipo avanza favorablemente gracias al nuevo planteamiento, y espera obtener resultados funcionales en los próximos días. Ambos miembros han avanzado en en su documentación.
 
- ### ACTA 2020/21-14
+ ### ACTA 2020/21-09
 * **Asistentes**: Marta Perea Olías, Manuel Recio Real
 
 * **Descripción de la reunión**:
@@ -155,7 +155,7 @@ Reunidos en Sevilla, el día 11 de enero de 2021, a las 11:20 horas:
 
 La funcionalidad esta completamente implementada y el grupo puede continuar haciendo pruebas. Las tareas de postprocesado siguen sin poder resolverse y se plantea comentar con el grupo abandonar definitivamente la idea de implementar también el postprocesado.
 
- ### ACTA 2020/21-15
+ ### ACTA 2020/21-10
 * **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
 
 * **Descripción de la reunión**:
@@ -165,7 +165,7 @@ Reunidos en Sevilla, el día 11 de enero de 2021, a las 17:30 horas:
 Se acuerda una reunión para comentar como va el proceso de postprocesado con la nueva estructura de envío de votos por arrays. Todos los grupos están de acuerdo en que les está consumiendo muchos recursos y que deberían emplearlos en otros aspectos de las funcionalidades más enfocado a la cabina.
 Se acepta no implementar el postprocesado y continuar con los tests de las diferentes funcionalidades.
 
- ### ACTA 2020/21-16
+ ### ACTA 2020/21-11
 * **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
 
 * **Descripción de la reunión**:
@@ -180,7 +180,7 @@ Alonso ha encontrado problemas a la hora de desplegar la aplicación con Heroku.
    * Conflicto: Problema con Heroku sin solucionarse. 
         * Acuerdo 2020/21-14-02: En el caso de que ninguno de los miembros pueda obtener una solución al problema, se acudirá al tutor del proyecto para solicitar consejo en este aspecto con el fin de no retrasar el desarrollo del proyecto general. 
 
- ### ACTA 2020/21-17
+ ### ACTA 2020/21-12
 * **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas 
 
 * **Descripción de la reunión**:
@@ -189,7 +189,7 @@ Reunidos en Sevilla, el día 13 de enero de 2021, a las 18:00 horas:
 
 Debido a que el problema no pudo resolverse por ninguno de los miembros del equipo, Alonso informó al resto de que contactaría con el profesor asignado en el proyecto en busca de orientación para el despliegue. Además se comentaron los problemas que se estaban encontrando con travis, y la necesidad de intentar encontrar una solución con la mayor brevedad posible.
 
- ### ACTA 2020/21-18
+ ### ACTA 2020/21-13
 * **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
 
 * **Descripción de la reunión**:
@@ -198,7 +198,7 @@ Reunidos en Sevilla, el día 14 de enero de 2021, a las 18:00 horas:
 
 Esta reunión va enfocada en el seguimiento de las diferentes funcionalidades. Todas han sido realizadas y se acuerda continuar con las pruebas unitarias, de modelo y automáticas. Además, al ser la última semana de desarrollo del proyecto, se acuerda realizar una reunión diaria hasta el día 18 de enero.
 
- ### ACTA 2020/21-19
+ ### ACTA 2020/21-14
 * **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
 
 * **Descripción de la reunión**:
@@ -208,7 +208,7 @@ Reunidos en Sevilla, el día 15 de enero de 2021, a las 11:00 horas:
 Reunión orientada al seguimiento del proyecto. Se avanza a buen ritmo con los tests de las funcionalidades. Sigue habiendo problemas con el despliegue en Heroku y travis genera conflicto con las pruebas de Selenium. El trabajo es más multifuncional y todos los miembros se implican con las incidencias del resto.
 Aunque el desarrollo avance a buen ritmo, el equipo decide centrarse en los problemas ya nombrados anteriormente para concluir el proyecto de acuerdo a los tiempos estipulados.
 
- ### ACTA 2020/21-20
+ ### ACTA 2020/21-15
 * **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
 
 * **Descripción de la reunión**:
@@ -224,7 +224,7 @@ Se acuerda acabar con el problema que genera travis, preparar la temática del v
   * Conflicto: Problema con Heroku. 
       * Acuerdo 2020/21-20-02: Se seguirá trabajando en esta funcionalidad, se escribirá un último correo al profesor de prácticas en caso de que este pueda ayudar en la resolución del problema, y en caso de no poder realizarse, se realizará un merge del proyecto completo sin errores a master y volverá a intentarse desde esta rama.
 
- ### ACTA 2020/21-20
+ ### ACTA 2020/21-16
 * **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
 
 * **Descripción de la reunión**:
