@@ -28,7 +28,7 @@
 Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
 * **Descripción de la reunión**:
 
-Reunidos en Sevilla, el día 5 de noviembre de 2020, a las 18:00 horas: 
+Reunidos en Sevilla, el día 5 de diciembre de 2020, a las 18:00 horas: 
 
 En esta primera reunión tendrá lugar el acta de constitución del proyecto. Se definirá el alcance del proyecto, la gestión y los criterios de aceptación en los que se basará el trabajo del equipo, así como información básica del proyecto, justificación del desarrollo del mismo y se empleará como guía que marcará el camino que seguirá el equipo de desarrollo.
 * **Acuerdos tomados**:
@@ -56,9 +56,9 @@ En esta primera reunión tendrá lugar el acta de constitución del proyecto. Se
 Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
 * **Descripción de la reunión**:
 
-Reunidos en Sevilla, el día 16 de noviembre de 2020, a las 11:00 horas: 
+Reunidos en Sevilla, el día 16 de diciembre de 2020, a las 11:00 horas: 
 
-Reunión de preparación del entorno de trabajo para los miembros del equipo. Se marcaron las herramientas a utilizar, destacando Trello para la creación de tableros de trabajo, donde se asignarían las tareas y se podría observar el desarrollo del proyecto, y el uso de GitHub como repositorio para el equipo, tanto para el código como para la documentación asociada al desarrollo del proyecto.
+Reunión de preparación del desarrollo. Se marcaron las herramientas a utilizar, destacando Trello para la creación de tableros de trabajo, donde se asignarían las tareas y se podría observar el desarrollo del proyecto, y el uso de GitHub como repositorio para el equipo, tanto para el código como para la documentación asociada al desarrollo del proyecto.
 También se acordó preparar el entorno de desarrollo para que todos los miembros puedan comenzar a trabajar de manera local en sus dispositivos.
 * **Acuerdos tomados**:
     * Conflicto: Llevar un seguimiento del trabajo de los miembros de equipo. 
@@ -73,86 +73,25 @@ También se acordó preparar el entorno de desarrollo para que todos los miembro
 Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
 * **Descripción de la reunión**:
 
-Reunidos en Sevilla, el día 23 de noviembre de 2020, a las 10:30 horas: 
+Reunidos en Sevilla, el día 23 de dicimbre de 2020, a las 10:30 horas: 
 
-Reunión de evaluación y reparto de tareas. Se presentaron un total de cuatro tareas asociadas a la aplicación Decide, y otras dos asociadas al desarrollo de la documentación de seguimiento del proyecto. Se estipuló un reparto por parejas para tres de las cuatros tareas de Decide, quedando la cuarta dependiente de la evolución del proyecto. Las tareas asociadas a la documentación se desarrollarán por todos los miembros del equipo.
+Reunión de reparto de tareas. Se presentaron un total de cuatro tareas asociadas a la aplicación Decide, y otras dos asociadas al desarrollo de la documentación de seguimiento del proyecto. Se estipuló un reparto por parejas para tres de las cuatros tareas de Decide, quedando la cuarta dependiente de la evolución del proyecto. Las tareas asociadas a la documentación se desarrollarán por todos los miembros del equipo.
 * **Acuerdos tomados**:
     * Conflicto: Reparto de las tareas de forma justa y equitativa. 
          * Acuerdo 2020/21-03-01: Emplear técnicas de azar para el reparto de tareas. Justificada por la experiencia equitativa de los miembros. 
 
- ### ACTA 2020/21-04
-* **Asistentes**: 
-
-Antonio Martínez Cabo, Jose Peñuela Ruíz
-* **Descripción de la reunión**:
-
-Reunidos en Sevilla, el día 5 de diciembre de 2020, a las 17:30 horas: 
-
-Reunión preparatoria para el desarrollo de la tarea conjunta asignada a los dos miembros del equipo. Se trató de manera general la definición de la funcionalidad a realizar, quedando como tarea para la próxima reunión elaborar un planteamiento de resolución del problema.
-
- ### ACTA 2020/21-05
-* **Asistentes**: 
-
-Alonso Rodríguez Llamas, David Toro Cuevas
-* **Descripción de la reunión**:
-
-Reunidos en Sevilla, el día 7 de diciembre de 2020, a las 18:45 horas: 
-
-Reunión preparatoria para el desarrollo de la tarea conjunta asignada a los dos miembros del equipo. Problema con el despliegue de uno de los miembros del equipo. La reunión se centró en la preparación del entorno de trabajo del alumno, posible soluciones y alternativas en el caso de no poder solucionarse de forma adecuada.
-
-   * Conflicto: Problemas con el entorno de trabajo.
-        * Acuerdo 2020/21-04-01: Uso de una maquina virtual limpia, con un espacio de memoria mayor que la anterior. 
-
  ### ACTA 2020/21-06
-* **Asistentes**: 
-
-Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas
-* **Descripción de la reunión**:
-
-Reunidos en Sevilla, el día 8 de diciembre de 2020, a las 18:45 horas: 
-
-Reunión de seguimiento del proyecto, todos los grupos avanzan con las diferentes tareas o desarrollan los documentos de seguimiento. La reunión se desarrolla sin incidentes. Avances en la tarea de pregunta del tipo si/no. Desarrollo de las actas de reuniones pertinentes y avances en la sección de entorno de desarrollo.
-
-La reunión transcurre de forma correcta.
-
- ### ACTA 2020/21-07
-* **Asistentes**: 
-
-Marta Perea Olías, Manuel Recio Real
-* **Descripción de la reunión**:
-
-Reunidos en Sevilla, el día 12 de diciembre de 2020, a las 12:00 horas: 
-
-Reunión de la pareja para seguimiento de las tareas y coordinación entre miembros. Se plantean algunos problemas con la creación de varios votos en una misma pregunta, y se acuerda centrarse en este aspecto durante la próxima semana.
-
-   * Conflicto: No encontrar una solución al problema planteado. 
-        * Acuerdo 2020/21-07-01: Acordar una reunión con el resto de miembros para encontrar una solución al problema planteado.
-
- ### ACTA 2020/21-08
 * **Asistentes**: 
 
 Marta Perea Olías, Antonio Martínez Cabo, Jose Peñuela Ruíz, Alonso Rodríguez Llamas, David Toro Cuevas
 * **Descripción de la reunión**:
 
-Reunidos en Sevilla, el día 16 de diciembre de 2020, a las 12:15 horas: 
+Reunidos en Sevilla, el día 4 de enero de 2021, a las 19:15 horas: 
 
 Marta ha organizado una reunión para plantear una posible solución a su tarea. Marta comenta que su desarrollo posiblemente modificará el desarrollo del resto de funcionalidades. El resto del equipo no pone inconvenientes y acuerdan seguir esta funcionalidad y la integración con el resto de cerca.
 
    * Conflicto: Crear posibles conflictos con la integración de la funcionalidad de multiquestion con el resto de implementaciones. 
         * Acuerdo 2020/21-08-01: Realizar un seguimiento completo de la funcionalidad y su impacto en el resto, para minimizar su posible impacto.
-
- ### ACTA 2020/21-09
-* **Asistentes**: 
-
-Marta Perea Olías, Antonio Martínez Cabo, Jose Peñuela Ruíz, Alonso Rodríguez Llamas, David Toro Cuevas
-* **Descripción de la reunión**:
-
-Reunidos en Sevilla, el día 22 de diciembre de 2020, a las 12:00 horas: 
-
-Reunión de seguimiento de todos los grupos. La funcionalidad de yes/no avanza a buen ritmo, pero las otras dos están encontrándose con una mayor dificultad de la esperada. Se propone no implementar la última funcionalidad del cliente móvil y centrarse únicamente en las tres primeras.
-
-   * Conflicto: No desarrollar las tres funcionalidades en el tiempo acordado. 
-        * Acuerdo 2020/21-09-01: Dar prioridad a las tres funcionalidades asignadas, dejando la última para el caso en el que se avance a un mayor ritmo.
 
  ### ACTA 2020/21-10
 * **Asistentes**: 
@@ -160,27 +99,12 @@ Reunión de seguimiento de todos los grupos. La funcionalidad de yes/no avanza a
 Antonio Martínez Cabo, Jose Peñuela Ruíz
 * **Descripción de la reunión**:
 
-Reunidos en Sevilla, el día 26 de diciembre de 2020, a las 20:00 horas: 
+Reunidos en Sevilla, el día 5 de enero de 2021, a las 20:00 horas: 
 
-La pareja que implementa la funcionalidad de yes/no se reúne para acordar finalizar la misma. El equipo decide dividir las tareas restantes en documentación y ayudar a los otros miembros con el desarrollo de sus funcionalidades.
+La pareja que implementa la funcionalidad de yes/no se reúne para coordinarse. El equipo decide dividir las tareas, realizar documentación y ayudar a los otros miembros con el desarrollo de sus funcionalidades al observar que su funcionalidad a priori parece más fácilmente implementable.
 
-   * Conflicto: Decidir si avanzar con el resto de procesos una vez finalizada su funcionalidad o ayudar al resto en la tareas mas complejas. 
+   * Conflicto: Decidir si avanzar con su funcionalidad o ayudar al resto en la tareas mas complejas. 
         * Acuerdo 2020/21-10-01: Realizar ambas siempre y cuando no se comprometa el desarrollo de la funcionalidad que tienen asignada.
-
- ### ACTA 2020/21-11
-* **Asistentes**: Marta Perea Olías, Alonso Rodríguez Llamas, David Toro Cuevas
-
-* **Descripción de la reunión**:
-
-Reunidos en Sevilla, el día 3 de enero de 2021, a las 13:00 horas: 
-
-Los encargados de realizar las funcionalidades de multiquestion y preferences se reúnen para valorar una posible implementación que logre enviar varios tipos de preguntas, incluyendo
-
-   * Conflicto: Nueva forma de envío de votos. 
-        * Acuerdo 2020/21-11-01: Realizar el envío de un array que incluya el conjunto de las opciones a las diferentes preguntas, y un array dentro del anterior con el orden de respuestas de las opciones en el caso de las preferencias. 
-
-   * Conflicto: Enviar los nuevos votos a Decide. 
-        * Acuerdo 2020/21-11-02: Centrarse en la implementación de la nueva forma de enviar datos y buscar posteriormente la forma de que la aplicación de Decide los procese. 
 
  ### ACTA 2020/21-12
 * **Asistentes**: Antonio Martínez Cabo, Jose Peñuela Ruíz, Marta Perea Olías, Manuel Recio Real, Alonso Rodríguez Llamas, David Toro Cuevas, David Benavides Cuevas
@@ -196,6 +120,21 @@ Seguimiento del proyecto por parte de uno de los coordinadores, David Benavides,
 
   * Conflicto: Gestionar las issues en el repositorio del equipo.
         * Acuerdo 2020/21-13-02: Crear incidencias en el tablero que facilita GitHub, siguiendo la estructura establecida en la documentación del equipo.
+
+ ### ACTA 2020/21-11
+* **Asistentes**: Marta Perea Olías, Alonso Rodríguez Llamas, David Toro Cuevas
+
+* **Descripción de la reunión**:
+
+Reunidos en Sevilla, el día 8 de enero de 2021, a las 13:00 horas: 
+
+Los encargados de realizar las funcionalidades de multiquestion y preferences se reúnen para valorar una posible implementación que logre enviar varios tipos de preguntas, incluyendo los tipos de preferencia. Se piensa en una posible implementación que envíe arrays en lugar de votaciones únicas. Supone un reto porque la aplicación no esta diseñada para esto, pero es la opción más viable y ambas partes acuerdan implementar esta estructura.
+
+   * Conflicto: Nueva forma de envío de votos. 
+        * Acuerdo 2020/21-11-01: Realizar el envío de un array que incluya el conjunto de las opciones a las diferentes preguntas, y un array dentro del anterior con el orden de respuestas de las opciones en el caso de las preferencias. 
+
+   * Conflicto: Enviar los nuevos votos a Decide. 
+        * Acuerdo 2020/21-11-02: Centrarse en la implementación de la nueva forma de enviar datos y buscar posteriormente la forma de que la aplicación de Decide los procese. 
 
  ### ACTA 2020/21-13
 * **Asistentes**: Alonso Rodríguez Llamas, David Toro Cuevas
