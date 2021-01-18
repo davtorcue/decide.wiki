@@ -487,11 +487,11 @@ Incialmente se supuso que valdría con añadir al fichero yml de travis las sigu
 
 Además de añadir algun archivo como el `Procfile`, y modificar otros como `requirements.txt` y `settings.py`.
 
-Esto resultó en errores a la hora de correr los tests en travis. Tras estudiar por qué saltaban estos errores, se llegó a la siguiente solución:
+Esto resultó en errores a la hora de correr los tests en travis. Tras estudiar por qué saltaban estos errores, se llegó a la siguiente solución, recogida en la incidencia número 54:
 
-_La solución es la siguiente: se guardan los archivos modificados para el correcto funcionamiento de Heroku como: settings.py y requirements.txt, y a parte, se guardan los archivos sin modificar con otro nombre: base_settings.py y base_requirements.txt de manera que antes de correr las pruebas en el build de travis, estos archivos con el nombre modificados, tomen el lugar de los archivos por defecto permitiendo así que las pruebas funcionen. Heroku tomará los archivos requirements.txt y settings.py de la rama. Esto se hace así porque en Heroku no tenemos control sobre qué archivos toma._
+_"Se guardan los archivos modificados para el correcto funcionamiento de Heroku como: settings.py y requirements.txt, y a parte, se guardan los archivos sin modificar con otro nombre: base_settings.py y base_requirements.txt de manera que antes de correr las pruebas en el build de travis, estos archivos con el nombre modificados, tomen el lugar de los archivos por defecto permitiendo así que las pruebas funcionen. Heroku tomará los archivos requirements.txt y settings.py de la rama. Esto se hace así porque en Heroku no tenemos control sobre qué archivos toma._
 _Consideramos esta solución aceptable puesto que la rama master no deberá ser usada en local para desarrollo, y debe tener siempre una versión estable y funcional de la aplicación._
-_Dejamos la rama develop-guadalhorce sin estos cambios, para que puedan correr los tests en local, para el futuro desarrollo de la aplicación._
+_Dejamos la rama develop-guadalhorce sin estos cambios, para que puedan correr los tests en local, para el futuro desarrollo de la aplicación."_
 
 Esto está recogido en una de nuestras incidencias. Para tener más información sobre cómo hemos llegado a esta solución, puede consultarse en el siguiente [link](https://github.com/davtorcue/decide/issues/54) .
 
