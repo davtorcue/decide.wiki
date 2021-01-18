@@ -711,7 +711,7 @@ O si queremos usar la rama ya existente, podemos ir a ella (siempre que tengamos
 
 8- Se desplegará en local y se comprobará que el cambio que se ha realizado funciona, después se correrán todos los tests para verificar que funcionan. Para desplegar en local se usará el comando:
 
-    ./manage.py runserver  ó ./manage.py runserver 0:8000 (Para los que usan máquina virtual sin interfaz)
+    ./manage.py runserver  ó ./manage.py runserver 0:8000 //Para los que usan máquina virtual sin interfaz
 
 9- Actualizar el estado de la incidencia a “Fixed” y se pasarla al estado Done. 
 
