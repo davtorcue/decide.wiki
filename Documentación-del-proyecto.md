@@ -463,11 +463,12 @@ Estas pruebas de selenium se lanzarán automáticamente una vez pasadas las prue
 Por otro lado, mientras que Travis corre las pruebas, **Codacy** controlará que nuestro nuevo código esté limpio y nos notificará posibles incidencias que se pueden dar.
 Para integrar esta herramienta con travis, es necesario obtener en Codacy una Project API del repositorio, y en travis, editar las propiedades del build y añadir la variable de entorno como “CODACY_PROJECT_TOKEN”
 
-**Heroku** es el entorno de despliegue que vamos a usar para nuestra aplicación. Para integrarlo con travis, en necesarios realizar algunos cambios en el .yaml. Es necesario incluir otra fase, que será la fase de deploy, en la que hay que especificar el proveedor, la app a desplegar, la estrategia y por último una api key, como se muestra a continuación:
+**Heroku** es uno de los entornos de despliegue que vamos a usar para nuestra aplicación. Para integrarlo con travis de forma que se realize un despliegue automático al pasar las pruebas, es necesario realizar algunos cambios en el .yaml y añadir algunos ficheros.
 
-/***TODO: incorporar archivo .yaml ***/
+El equipo ha intentado realizar esta integración pero no lo ha conseguido. Se puede encontrar más información en el issue#54.
 
-En cuanto a los *indicadores de calidad de los builds*, comprobaremos que:
+### Indicadores de calidad
+En cuanto a los **indicadores de calidad de los builds**, comprobaremos que:
 
 * No haya duplicaciones de código
 * No haya variables ni métodos que no se usan
@@ -484,7 +485,6 @@ Para realizar todas estas comprobaciones usaremos la herramienta Codacy. Esta he
 * El método sLoC, el cuál nos brindará información sobre la relación que existe entre las lineas de código fuente y los métodos, de forma que podemos medir el tamaño de cada clase. El sLoC deberá tener un valor aproximadamente igual o menor a 10 para así mostrar unas clases que no sean excesivamente complicadas.
 
 Mediante estos indicadores, el equipo considera que se puede brindar un código de calidad.
-
 
 ## Gestión de liberaciones, despliegue y entregas
 
