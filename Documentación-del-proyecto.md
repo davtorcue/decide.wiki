@@ -19,7 +19,7 @@
 
 # Documento del desarrollo
 ## Resumen ejecutivo
-El equipo de desarrollo guadalhorce-decide acordó basar el desarrollo de su proyecto en la cabina (booth) de la aplicación Decide, realizando principalmente mejoras para la creación de votaciones de diferentes tipos, con el fin de poder acceder a un público mayor. Entre estas mejoras se encuentran el diseño de una cabina de votación de tipo sí/no, la posibilidad de realizar varias votaciones diferentes desde una misma cabina, e implementación de una cabina que permitiese realizar preguntas según un orden de preferencia. 
+El equipo de desarrollo guadalhorce-decide acordó basar el desarrollo de su proyecto en la cabina (booth) de la aplicación Decide, realizando principalmente mejoras para la creación de votaciones de diferentes tipos. Entre estas mejoras se encuentran el diseño de una cabina de votación de tipo sí/no, la posibilidad de realizar varias votaciones diferentes desde una misma cabina, e implementación de una cabina que permita realizar preguntas por preferencia. 
 
 Además de estas tres funcionalidades, se planteó una cuarta, implementar un cliente de escritorio de móvil para la cabina, que, como explicaremos más adelante, no pudo llegarse a realizar.
 
@@ -27,7 +27,7 @@ Nos centraremos ahora en analizar las tres funcionalidades principales, y las di
 
 * **Votación de tipo sí/no**
 
-Esta funcionalidad permite realizar una votación con dos opciones diferentes, de manera automática, marcando únicamente una casilla a la hora de crear una pregunta (question). Además de esta funcionalidad, debíamos imposibilitar la creación de opciones en el caso de  que se señalase como tipo sí/no.
+Esta funcionalidad permite realizar una pregunta con dos opciones diferentes, de manera automática, marcando únicamente una casilla a la hora de crear la question. Además de esta funcionalidad, debíamos imposibilitar la creación de opciones en el caso de  que se señalase como tipo sí/no.
 La implementación, si no fue sencilla por el proceso de aprendizaje del lenguaje y el framework, se pudo realizar con relativa rapidez, dando una cabina con un aspecto limpio y claro según las exigencias.
 
 * **Votación “multiquestion”**
@@ -157,7 +157,7 @@ Por último, vamos a poner un ejemplo de un cambio propuesto al sistema y vamos 
 
 ## Entorno de desarrollo
 
-En esta sección, se realizará una descripción del entorno de desarrollo que los diferentes miembros del equipo hemos escogido con el fin de facilitar el desempeño y la comunicación entre nosotros. Este entorno no dependerá del uso de una máquina virtual desde Windows o del propio sistema operativo de Ubuntu. Una vez aclarado este aspecto, se explicará en que se basa nuestro entorno, y en cuales son los pasos necesarios a realizar para que cualquiera persona que lo necesite pueda preparar su equipo para empezar a desarrollar en este proyecto.
+En esta sección, se realizará una descripción del entorno de desarrollo que los diferentes miembros del equipo hemos escogido con el fin de facilitar el desempeño y la comunicación entre nosotros. Este entorno no dependerá del uso de una máquina virtual desde Windows o del propio sistema operativo de Ubuntu. Una vez aclarado este aspecto, se explicará en qué se basa nuestro entorno, y en cuales son los pasos necesarios a realizar para que cualquier persona que lo necesite pueda preparar su equipo para empezar a desarrollar en este proyecto.
 
 El entorno de desarrollo elegido se centrará en Django y cada miembro desarrollará las diferentes funcionalidades de forma local, actualizando con sus implementaciones el repositorio alojado en la herramienta de gestión de código fuente GitHub.
 
@@ -171,7 +171,7 @@ A continuación, dentro de la carpeta clonada decide, crearemos un entorno virtu
 
     python3 -m venv guadalhorce 
 
-Destacar que guadalhorce el nombre elegido para nuestro entorno virtual. El siguiente paso es indicar a python que se usará ese entorno para instalar todas las dependencias, esto se encuentra en un script situado dentro de guadalhorce, y se indicará a través de la siguiente línea de comando:
+Destacar que guadalhorce es el nombre elegido para nuestro entorno virtual. El siguiente paso es indicar a python que se usará ese entorno para instalar todas las dependencias, esto se encuentra en un script situado dentro de guadalhorce, y se indicará a través de la siguiente línea de comando:
 
     source guadalhorce/bin/activate
 
@@ -185,11 +185,11 @@ Ya podemos configurar la base de datos, en este caso estamos empleando postgres 
 
 Ya tenemos permisos para crear usuarios.
 
-Siendo usuario de postgres, lanzaremos dos sentencias sql, que nos permitan crear primero un usuario, a través de la sentencia:
+Siendo usuario de postgres, lanzaremos una sentencia sql, que nos permita crear un usuario:
  
     psql -c “create user guadalhorce with password ‘guadalhorce’”
  
-El usuario y la contraseña será el mismo para todos los miembros del equipo, para evitar así posibles olvidos para los diferentes usuarios.
+El usuario y la contraseña elegidas dependerán de la elección de cada miembro del equipo.
 
 La creación de la base de datos en sí es muy parecida al paso anterior, cambiando la sentencia sql por:
  
@@ -201,7 +201,7 @@ Navegamos a la carpeta decide (decide/decide) y copiamos el archivo local_settin
 
     cp local_settings.example.py local_settings.py 
 
-La edición del archivo, en caso de necesitarse, puede hacerse con cualquier de las herramientas de edición de texto de las que disponga. Se modificarán las URLs en la sección de APIS y la URL de la sección BASEURL.
+La edición del archivo, en caso de necesitarse, puede hacerse con cualquiera de las herramientas de edición de texto de las que disponga. Se modificarán las URLs en la sección de APIS y la URL de la sección BASEURL.
 
 Continuaremos con la migración, que creará las tablas de la base de datos para almacenar los datos de la aplicación de decide. Para ello, ejecutaremos:
  
@@ -227,7 +227,7 @@ Una vez creado el super usuario correctamente, únicamente tenemos que ejecutar:
  
 Así la aplicación de decide se estará ejecutando en la dirección local señalada para ello en local_settings.py. Se accederá con el usuario previamente creado y ya podrán realizarse las pruebas y modificaciones que sean necesarias.
 
-Únicamente señalar que para un mejor desempeño de las tareas, todos los miembros del equipo hemos acordado utilizar Visual Studio Code, que facilita una interfaz de trabajo más cómoda e intuitiva que la terminal convencional, haciendo más eficiente el desempeño del trabajo.
+Únicamente señalar que para un mejor desempeño de las tareas, todos los miembros del equipo hemos acordado utilizar Visual Studio Code, siempre y cuando las condiciones de los equipos lo permitan. Esta herramienta facilita una interfaz de trabajo más cómoda e intuitiva que la terminal convencional, haciendo más eficiente el desempeño del trabajo.
 
 ## Gestión de incidencias
 
@@ -660,6 +660,6 @@ En cuanto a la entrega de código, en un principio el código se entregará en g
 
 ## Conclusiones y trabajo futuro
 
-Durante la evolución del proyecto, el equipo ha comprendido la importancia que tiene conocer en profundidad las tecnologías empleadas en el desarrollo, pues son estas las herramientas con las que trabajarán los miembros del equipo y su habilidad con ellas. También ha aprendido que la que la coordinación con el resto de miembros del equipo es de vital importancia para evitar posibles problemas y malentendidos, o al menos minimizar su impacto al encontrarse en una fase temprana del desarrollo. 
+Durante la evolución del proyecto, el equipo ha comprendido la importancia que tiene conocer en profundidad las tecnologías empleadas en el desarrollo, pues son estas las herramientas con las que trabajarán los miembros del equipo y su habilidad con ellas. También ha aprendido que la que la coordinación con el resto de miembros del equipo es de vital importancia para evitar posibles problemas y malentendidos, o al menos minimizar su impacto al encontrarse en una fase temprana del desarrollo.
 
 Como posible trabajo a futuro, el equipo ha implementado nuevas formas de crear votos y preguntas. La interfaz de cabina está bien desarrollada al igual que el envío de los votos, pero el sistema aún no es capaz de procesar la nueva forma de enviar estos votos a través de los arrays. Creemos que sería interesante implementar por completo estas nuevas funcionalidades, ya que ofrecería nuevas posibilidades para Decide y expandiría el abanico de usuarios que estarían interesados en usar esta aplicación.
