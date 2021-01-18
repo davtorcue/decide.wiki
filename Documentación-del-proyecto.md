@@ -238,7 +238,7 @@ Es importante destacar que nuestro proyecto, al tratarse de un trabajo que se ha
 
 Un resumen de cómo funcionaría el proceso comenzaría con la detección de un fallo, bug o algún funcionamiento anómalo , incluso de un comportamiento de nuestro sistema que alguno de los miembros del grupo de trabajo no considere correcto o prefiere que sea tratado de otra manera. Esta detección daría lugar a una ‘CR’ (change request) o petición de cambio que llegará a los desarrolladores. Tras revisar y estudiar dicha petición tendremos tres maneras distintas de tratarla. La primera de las opciones sería rechazarla, en cuyo caso se notificará este rechazo al emisor de la petición de cambio.
 La segunda opción sería aplazarla y se requerirá al propietario de la petición que nos proporcione información extra para poder tratar mejor su propuesta de cambio.
-La tercera, por último, sería aceptarla, que daría paso a la preparación de la incidencia y su paquete de trabajo, así como su planificación y asignación a uno o más miembros del grupo. Una vez hecho esto habrá que priorizar este cambio y añadir todas las etiquetas necesarias para definir la incidencia y podremos entonces finalmente pasar a implementar el cambio. Conforme se trabaja en este cambio y una vez se haya finalizado es importante ir actualizando la información relacionada con la incidencia (como el estado de la misma). También, si procede, se deberá vincular dicha incidencia a un commit.
+La tercera, por último, sería aceptarla, que daría paso a la preparación de la incidencia y su paquete de trabajo, así como su planificación y asignación a uno o más miembros del grupo. Una vez hecho esto habrá que priorizar este cambio y añadir todas las etiquetas necesarias para definir la incidencia y podremos entonces finalmente pasar a implementar el cambio. Conforme se trabaja en este cambio y una vez se haya finalizado es importante ir actualizando la información relacionada con la incidencia (como el estado de la misma). También, si procede, se podrá vincular dicha incidencia a un pull request
 Por último, una vez la incidencia haya sido completada, se añadirá un comentario que resuma cómo se ha resuelto (o no resuelto) la incidencia de forma breve y esta quedará verificada y se podrá cerrar.
 Si al trabajar en el cambio o al estudiarlo con el equipo se decide que no se implementará dicho cambio se justificará dicha decisión con un comentario en la incidencia.
 
@@ -271,12 +271,6 @@ Tendremos una gran cantidad de etiquetas de las cuales algunas vienen ya predefi
 3. Etiqueta del estado de la incidencia:
 
 * **New**: Indica que la incidencia se acaba de crear y todavía no se ha estudiado.
-	
-* **Accepted**: Indica que la incidencia, tras estudiarse, ha sido aceptada.
-	
-* **Deferred**: Indica que la incidencia, tras estudiarse, ha sido aplazada.
-
-* **Rejected**: Indica que la incidencia, tras estudiarse, ha sido rechazada.
 
 * **Started**: Indica que se ha empezado a trabajar en dicha incidencia.
 
@@ -291,6 +285,14 @@ Tendremos una gran cantidad de etiquetas de las cuales algunas vienen ya predefi
 5. Etiqueta de rol:
 
 * Definen el rol encargado de tratar dicha incidencia y es importante hacerlo, para tener claro quién es el responsable. En nuestro caso, todos los integrantes del proyecto somos desarrolladores y un jefe de proyecto, por lo que las etiquetas de este tipo que tendremos disponibles son **PM** (Project Manager) y **ALL**, haciendo referencia a que todos los miembros, como desarrolladores, somos responsables de dicha incidencia.
+
+6. Estado de aceptación:
+
+* **Accepted**: Indica que la incidencia, tras estudiarse, ha sido aceptada.
+	
+* **Deferred**: Indica que la incidencia, tras estudiarse, ha sido aplazada.
+
+* **Rejected**: Indica que la incidencia, tras estudiarse, ha sido rechazada.
 
 ### Proceso de depuración
 
@@ -312,7 +314,7 @@ Si tras hacer varias hipótesis y experimentos no damos con la tecla podremos so
 
 3. Arreglar
 
-Partiendo de un estado inicial en que nuestras pruebas pasan correctamente podremos crear una nueva pequeña prueba que testee la parte del código diagnosticada y con esto podremos confirmar que hay un problema en esa parte y podremos empezar a arreglar dicho código.
+Partiendo de un estado inicial en que nuestras pruebas pasan correctamente podremos crear una nueva pequeña prueba que testee la parte del código diagnosticada y con esto podremos confirmar que hay un problema en esa parte y podremos empezar a arreglar dicho código. Destacar que es posible que según cómo sean el cambio o los cambios planteados no se realicen pruebas para testear, las cuales se aplicarán especialmente con bugs o cambios que modifiquen el funcionamiento del sistema.
 Después de esto comprobaremos que el error se ha subsanado bien pasando las pruebas y entonces subiremos nuestro progreso.
 
 4. Analizar
