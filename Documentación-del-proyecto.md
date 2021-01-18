@@ -52,12 +52,12 @@ El equipo ha desplegado a su vez el sistema en Heroku y a través de contenedore
 ### Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC| Test | Issues | Incremento |
 | ------------- | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| Martínez Cabo, Antonio  | x  | x  | x  | x  | x  | Desarrollo de la funcionalidad  votación de tipo sí/no  |
-| Peñuela Ruíz, Jose  | x  | x  | x  | x  | x  | Desarrollo de la funcionalidad  votación de tipo sí/no  |
-| Perea Olías, Marta  | x  | x  | x  | x  | x  | Desarrollo de la funcionalidad votación “multiquestion” |
-| Recio Real, Manuel | x  | x  | x  | x  | x  | Desarrollo de la funcionalidad votación “multiquestion”  |
-| Rodríguez Llamas, Alonso  | x  | x  | x  | x  | x  | Desarrollo de la funcionalidad votación de tipo preferencia  |
-| Toro Cuevas, David | x  | x  | x  | x  | x  | Desarrollo de la funcionalidad votación de tipo preferencia  |
+| Martínez Cabo, Antonio  | x  | 200 | x  | x  | x  | Desarrollo de la funcionalidad  votación de tipo sí/no  |
+| Peñuela Ruíz, Jose  | x  | x  | 547 | x  | x  | Desarrollo de la funcionalidad  votación de tipo sí/no  |
+| Perea Olías, Marta  | x  | x | 315 | x  | x  | Desarrollo de la funcionalidad votación “multiquestion” |
+| Recio Real, Manuel | x  | x | x | x  | x  | Desarrollo de la funcionalidad votación “multiquestion”  |
+| Rodríguez Llamas, Alonso  | x | x | x  | x  | x  | Desarrollo de la funcionalidad votación de tipo preferencia  |
+| Toro Cuevas, David | x  | x  | x | x  | x  | Desarrollo de la funcionalidad votación de tipo preferencia  |
 | **TOTAL** | x  | x  | x  | x  | x  |   |
 
 * Horas: Tiempo invertido por los miembros del equipo en el desarrollo del proyecto.
