@@ -681,6 +681,52 @@ En cuanto a la entrega de código, en un principio el código se entregará en g
 
 ## Ejercicio de propuesta de cambio
 
+El ejercicio de propuesta de cambio que nuestro equipo ha elegido es uno simple que se realizaría sobre la funcionalidad de preguntas de si/no. Esta propuesta es la siguiente: “Modificar la creación de preguntas de si/no para que se creen preguntas de si/no/no sé” 
+
+Para ello se va a definir el conjunto de pasos a realizar para que se realice el cambio: 
+
+1- Hacer una incidencia de cambio en GitHub según lo que dicta el documento de gestión de incidencias. 
+
+2- Se hablaría en grupo sobre si se acepta, se aplaza o se rechaza la incidencia (En este caso se aceptaría por el hecho de estar en una defensa). Se modificaría la incidencia y añadir todas las etiquetas correspondientes, que en este caso serían: New, Accepted, Enhancement, Rol:All y una prioridad y, por último, se asignaría a los componentes del grupo.
+
+3- En este caso podríamos crear una rama propia para la incidencia o seguir desde la rama que hemos estado usando para integración continua de guadalhorce-yesno. La rama se podría crear desde GitHub y no haría falta ningún comando, si se quiere utilizar un comando se haría:
+    
+    git branch <nombreDeLaRama>
+
+O si queremos usar la rama ya existente, podemos ir a ella (siempre que tengamos el repositorio clonado) con:
+
+    git switch guadalhorce-yesno
+
+4- Colocamos la tarea en "In progress" en la tabla de incidencias y cambiaremos sus tags según en qué momento de desarrollo se encuentra (en este caso con la etiqueta "Started" por ejemplo.
+
+5- Clonamos el repositorio si no lo teníamos clonado ya y entramos en la rama en la que vamos a hacer el cambio con:
+
+     git switch <nombreDeLaRama>
+
+6- Antes de implementar el cambio realizaremos un test para ese cambio y comprobaremos que dicho test no funciona sin la modificación, para ello usaremos el siguiente comando para correr las pruebas:
+
+    ./manage.py test <Carpeta con los tests> 
+
+7- Realizamos el cambio, en este caso particular hay que cambiar el “@receiver” que crea automáticamente la pregunta de si/no para que añada una tercera opción que sea “no se” y habría que modificar los métodos "clean" para la validación. Miraremos si el test que fallaba antes ahora funciona y nos ayudará a saber si el cambio es correcto. 
+
+8- Se desplegará en local y se comprobará que el cambio que se ha realizado funciona, después se correrán todos los tests para verificar que funcionan. Para desplegar en local se usará el comando:
+
+    ./manage.py runserver  ó ./manage.py runserver 0:8000 (Para los que usan máquina virtual sin interfaz)
+
+9- Actualizar el estado de la incidencia a “Fixed” y se pasarla al estado Done. 
+
+10- Una vez que comprobamos que todo funciona en local, procederemos a hacer un pull request hacia la rama master y verificaremos que Travis y Codacy pasen las pruebas. Los comandos a utilizar son los siguientes:
+
+    git status //Mirar los archivos que se han modificado
+    git add <archivo> o git add -A //Para meter en el commit los archivos modificados
+    git commit -m "mensaje" //Hacer el commit, hay que mirar que tengan el formato descrito en la gestión del código fuente
+    git push 
+
+11- Se pasará la incidencia a “verified” y se cerrará explicando su resolución, por último, se cerrará y se le vinculará la pull request. 
+
+12- Una vez aceptado el pull request verificaremos que se lance un build en Travis que, a su vez, automáticamente lanzará el despliegue de la aplicación en heroku.
+
+ 
 ## Conclusiones y trabajo futuro
 
 Durante la evolución del proyecto, el equipo ha comprendido la importancia que tiene conocer en profundidad las tecnologías empleadas en el desarrollo, pues son estas las herramientas con las que trabajarán los miembros del equipo y su habilidad con ellas. También ha aprendido que la que la coordinación con el resto de miembros del equipo es de vital importancia para evitar posibles problemas y malentendidos, o al menos minimizar su impacto al encontrarse en una fase temprana del desarrollo.
