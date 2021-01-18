@@ -8,12 +8,12 @@
 ## Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto
 | Miembro del equipo |Esfuerzo |
 | ------------- | :-------------: |
-| Martínez Cabo, Antonio  | x  | x  | 
-| Peñuela Ruíz, Jose  | x  | x  | 
-| Perea Olías, Marta  | x  | x  |
-| Recio Real, Manuel | x  | x  | 
-| Rodríguez Llamas, Alonso  | x  | x  | 
-| Toro Cuevas, David | x  | x  |
+| Martínez Cabo, Antonio  | 9 | 
+| Peñuela Ruíz, Jose  | 9 | 
+| Perea Olías, Marta  | 10 | 
+| Recio Real, Manuel | 7 | 
+| Rodríguez Llamas, Alonso  | 9 | 
+| Toro Cuevas, David | 8  | 
 
 ## Enlaces de interés:
 
@@ -52,13 +52,13 @@ El equipo ha desplegado a su vez el sistema en Heroku y a través de contenedore
 ### Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC| Test | Issues | Incremento |
 | ------------- | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| Martínez Cabo, Antonio  | x  | 7 | 200 | 9 | x | Desarrollo de la funcionalidad  votación de tipo sí/no  |
-| Peñuela Ruíz, Jose  | x  | 21 | 403 | 7 | x | Desarrollo de la funcionalidad  votación de tipo sí/no  |
-| Perea Olías, Marta  | x  | 43 | 315 | 11 | x  | Desarrollo de la funcionalidad votación “multiquestion” |
-| Recio Real, Manuel | x  | 3 | 187 | 3 | x | Desarrollo de la funcionalidad votación “multiquestion”  |
-| Rodríguez Llamas, Alonso  | x | 24 | 275 | 6 | x  | Desarrollo de la funcionalidad votación de tipo preferencia  |
-| Toro Cuevas, David | x  | 15 | 263 | 5 | x  | Desarrollo de la funcionalidad votación de tipo preferencia  |
-| **TOTAL** | x  | 113 | 1643  | 41 | x  |   |
+| Martínez Cabo, Antonio  | 70 | 11 | 210 | 9 | 11 | Desarrollo de la funcionalidad  votación de tipo sí/no  |
+| Peñuela Ruíz, Jose  | 75 | 21 | 403 | 7 | 10 | Desarrollo de la funcionalidad  votación de tipo sí/no  |
+| Perea Olías, Marta  | 90 | 46 | 321 | 11 | 11 | Desarrollo de la funcionalidad votación “multiquestion” |
+| Recio Real, Manuel | 50 | 3 | 187 | 3 | 3 | Desarrollo de la funcionalidad votación “multiquestion”  |
+| Rodríguez Llamas, Alonso  | 82 | 24 | 275 | 6 | 8 | Desarrollo de la funcionalidad votación de tipo preferencia  |
+| Toro Cuevas, David | 60 | 15 | 263 | 5 | 6 | Desarrollo de la funcionalidad votación de tipo preferencia  |
+| **TOTAL** | 427 | 113 | 1643 | 41 | 46 |   |
 
 * Horas: Tiempo invertido por los miembros del equipo en el desarrollo del proyecto.
 * Commits: hace referencia a las actualizaciones del código que hace un miembro del equipo desde su dispositivo local al repositorio compartido.
